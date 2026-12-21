@@ -1,17 +1,47 @@
 {
-  "metro_stress": 1.3,
-  "metro_congestion": 0.116,
-  "weather_condition": "rain",
-  "weather_score": 0.3,
-  "active_alerts": 97,
+  "metro_stress": 0.99,
+  "metro_congestion": 0.1494,
+  "weather_condition": "clear",
+  "weather_score": 0.0,
+  "active_alerts": 102,
   "top_stressed_hexes": [
+    {
+      "hex_id": "88283082b9fffff",
+      "center": {
+        "lat": 37.78759,
+        "lon": -122.422615
+      },
+      "stress_score": 5.24,
+      "active_incidents": 0,
+      "active_work_zones": 2
+    },
+    {
+      "hex_id": "88283082a3fffff",
+      "center": {
+        "lat": 37.792379,
+        "lon": -122.401821
+      },
+      "stress_score": 5.19,
+      "active_incidents": 0,
+      "active_work_zones": 11
+    },
+    {
+      "hex_id": "88283082b1fffff",
+      "center": {
+        "lat": 37.795824,
+        "lon": -122.419589
+      },
+      "stress_score": 5.14,
+      "active_incidents": 0,
+      "active_work_zones": 8
+    },
     {
       "hex_id": "88283082abfffff",
       "center": {
         "lat": 37.784145,
         "lon": -122.404849
       },
-      "stress_score": 5.39,
+      "stress_score": 5.09,
       "active_incidents": 0,
       "active_work_zones": 5
     },
@@ -21,39 +51,9 @@
         "lat": 37.773515,
         "lon": -122.418271
       },
-      "stress_score": 5.35,
+      "stress_score": 5.04,
       "active_incidents": 0,
       "active_work_zones": 9
-    },
-    {
-      "hex_id": "88283082a3fffff",
-      "center": {
-        "lat": 37.792379,
-        "lon": -122.401821
-      },
-      "stress_score": 5.33,
-      "active_incidents": 0,
-      "active_work_zones": 8
-    },
-    {
-      "hex_id": "88283082b1fffff",
-      "center": {
-        "lat": 37.795824,
-        "lon": -122.419589
-      },
-      "stress_score": 5.31,
-      "active_incidents": 0,
-      "active_work_zones": 8
-    },
-    {
-      "hex_id": "88283082b9fffff",
-      "center": {
-        "lat": 37.78759,
-        "lon": -122.422615
-      },
-      "stress_score": 5.29,
-      "active_incidents": 0,
-      "active_work_zones": 2
     },
     {
       "hex_id": "8828308287fffff",
@@ -61,7 +61,7 @@
         "lat": 37.78175,
         "lon": -122.415245
       },
-      "stress_score": 5.19,
+      "stress_score": 5.03,
       "active_incidents": 0,
       "active_work_zones": 2
     },
@@ -71,7 +71,7 @@
         "lat": 37.798219,
         "lon": -122.409192
       },
-      "stress_score": 5.08,
+      "stress_score": 4.98,
       "active_incidents": 0,
       "active_work_zones": 7
     },
@@ -81,7 +81,7 @@
         "lat": 37.77591,
         "lon": -122.407876
       },
-      "stress_score": 4.8,
+      "stress_score": 4.68,
       "active_incidents": 0,
       "active_work_zones": 2
     },
@@ -91,27 +91,7 @@
         "lat": 37.751202,
         "lon": -122.416953
       },
-      "stress_score": 4.63,
-      "active_incidents": 0,
-      "active_work_zones": 1
-    },
-    {
-      "hex_id": "882830828bfffff",
-      "center": {
-        "lat": 37.77112,
-        "lon": -122.428665
-      },
-      "stress_score": 4.52,
-      "active_incidents": 0,
-      "active_work_zones": 1
-    },
-    {
-      "hex_id": "882830829dfffff",
-      "center": {
-        "lat": 37.776959,
-        "lon": -122.436035
-      },
-      "stress_score": 4.43,
+      "stress_score": 4.39,
       "active_incidents": 0,
       "active_work_zones": 1
     },
@@ -121,7 +101,27 @@
         "lat": 37.779355,
         "lon": -122.42564
       },
-      "stress_score": 4.35,
+      "stress_score": 4.34,
+      "active_incidents": 0,
+      "active_work_zones": 1
+    },
+    {
+      "hex_id": "882830828bfffff",
+      "center": {
+        "lat": 37.77112,
+        "lon": -122.428665
+      },
+      "stress_score": 4.26,
+      "active_incidents": 0,
+      "active_work_zones": 1
+    },
+    {
+      "hex_id": "882830829dfffff",
+      "center": {
+        "lat": 37.776959,
+        "lon": -122.436035
+      },
+      "stress_score": 4.17,
       "active_incidents": 0,
       "active_work_zones": 1
     },
@@ -131,19 +131,9 @@
         "lat": 37.786539,
         "lon": -122.394451
       },
-      "stress_score": 4.23,
+      "stress_score": 4.04,
       "active_incidents": 0,
       "active_work_zones": 1
-    },
-    {
-      "hex_id": "88283082c9fffff",
-      "center": {
-        "lat": 37.742965,
-        "lon": -122.419978
-      },
-      "stress_score": 4.11,
-      "active_incidents": 0,
-      "active_work_zones": 2
     },
     {
       "hex_id": "88283082e3fffff",
@@ -151,9 +141,19 @@
         "lat": 37.770068,
         "lon": -122.400507
       },
-      "stress_score": 4.06,
+      "stress_score": 3.87,
       "active_incidents": 0,
       "active_work_zones": 5
+    },
+    {
+      "hex_id": "88283082c9fffff",
+      "center": {
+        "lat": 37.742965,
+        "lon": -122.419978
+      },
+      "stress_score": 3.83,
+      "active_incidents": 0,
+      "active_work_zones": 2
     },
     {
       "hex_id": "8828309563fffff",
@@ -161,7 +161,7 @@
         "lat": 37.712408,
         "lon": -122.421684
       },
-      "stress_score": 4.06,
+      "stress_score": 3.7,
       "active_incidents": 0,
       "active_work_zones": 4
     },
@@ -171,27 +171,17 @@
         "lat": 37.766326,
         "lon": -122.44945
       },
-      "stress_score": 3.94,
+      "stress_score": 3.69,
       "active_incidents": 0,
       "active_work_zones": 2
     },
     {
-      "hex_id": "88283082cbfffff",
+      "hex_id": "88283082bdfffff",
       "center": {
-        "lat": 37.748807,
-        "lon": -122.427345
+        "lat": 37.789985,
+        "lon": -122.412219
       },
-      "stress_score": 3.39,
-      "active_incidents": 0,
-      "active_work_zones": 1
-    },
-    {
-      "hex_id": "88283082a9fffff",
-      "center": {
-        "lat": 37.778304,
-        "lon": -122.397479
-      },
-      "stress_score": 3.33,
+      "stress_score": 3.24,
       "active_incidents": 0,
       "active_work_zones": 0
     },
@@ -201,14 +191,24 @@
         "lat": 37.761832,
         "lon": -122.403534
       },
-      "stress_score": 3.33,
+      "stress_score": 3.18,
       "active_incidents": 0,
       "active_work_zones": 1
+    },
+    {
+      "hex_id": "8828308295fffff",
+      "center": {
+        "lat": 37.785194,
+        "lon": -122.43301
+      },
+      "stress_score": 3.16,
+      "active_incidents": 0,
+      "active_work_zones": 0
     }
   ],
   "total_active_incidents": 1,
-  "total_active_work_zones": 78,
-  "total_traffic_segments": 2456,
+  "total_active_work_zones": 81,
+  "total_traffic_segments": 2462,
   "hex_count": 318,
   "resolution": 8,
   "bbox": [
@@ -217,5 +217,5 @@
     -122.35,
     37.83
   ],
-  "computed_at": "2026-12-21T16:25:28.293331+00:00"
+  "computed_at": "2026-12-21T23:20:36.158668+00:00"
 }
