@@ -1,15 +1,39 @@
 [
   {
+    "hex_id": "88283082b9fffff",
+    "center": {
+      "lat": 37.78759,
+      "lon": -122.422615
+    },
+    "stress_score": 5.56,
+    "breakdown": {
+      "work_zone_score": 1.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.2412,
+      "weather_score": 0.3,
+      "intersection_score": 1.0,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 2,
+      "active_planned_events": 0,
+      "traffic_segments": 50
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848979+00:00"
+  },
+  {
     "hex_id": "8828308281fffff",
     "center": {
       "lat": 37.773515,
       "lon": -122.418271
     },
-    "stress_score": 5.4,
+    "stress_score": 5.46,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1748,
+      "congestion_score": 0.202,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -21,31 +45,55 @@
       "traffic_segments": 84
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852791+00:00"
+    "computed_at": "2026-12-31T01:24:26.848427+00:00"
   },
   {
-    "hex_id": "88283082b9fffff",
+    "hex_id": "88283082b5fffff",
     "center": {
-      "lat": 37.78759,
-      "lon": -122.422615
+      "lat": 37.798219,
+      "lon": -122.409192
     },
-    "stress_score": 5.37,
+    "stress_score": 5.42,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1642,
+      "congestion_score": 0.1843,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
-      "active_work_zones": 2,
+      "active_work_zones": 8,
       "active_planned_events": 0,
-      "traffic_segments": 50
+      "traffic_segments": 21
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853280+00:00"
+    "computed_at": "2026-12-31T01:24:26.848933+00:00"
+  },
+  {
+    "hex_id": "88283082a3fffff",
+    "center": {
+      "lat": 37.792379,
+      "lon": -122.401821
+    },
+    "stress_score": 5.41,
+    "breakdown": {
+      "work_zone_score": 1.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1789,
+      "weather_score": 0.3,
+      "intersection_score": 1.0,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 12,
+      "active_planned_events": 0,
+      "traffic_segments": 56
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848752+00:00"
   },
   {
     "hex_id": "882830828dfffff",
@@ -53,11 +101,11 @@
       "lat": 37.767674,
       "lon": -122.410902
     },
-    "stress_score": 5.35,
+    "stress_score": 5.4,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.2302,
+      "congestion_score": 0.249,
       "weather_score": 0.3,
       "intersection_score": 0.9275,
       "planned_event_score": 0.0
@@ -69,31 +117,7 @@
       "traffic_segments": 60
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852947+00:00"
-  },
-  {
-    "hex_id": "88283082a3fffff",
-    "center": {
-      "lat": 37.792379,
-      "lon": -122.401821
-    },
-    "stress_score": 5.33,
-    "breakdown": {
-      "work_zone_score": 1.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1486,
-      "weather_score": 0.3,
-      "intersection_score": 1.0,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 11,
-      "active_planned_events": 0,
-      "traffic_segments": 56
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853088+00:00"
+    "computed_at": "2026-12-31T01:24:26.848602+00:00"
   },
   {
     "hex_id": "88283082b1fffff",
@@ -101,11 +125,11 @@
       "lat": 37.795824,
       "lon": -122.419589
     },
-    "stress_score": 5.32,
+    "stress_score": 5.4,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.145,
+      "congestion_score": 0.1772,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -117,31 +141,7 @@
       "traffic_segments": 18
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853195+00:00"
-  },
-  {
-    "hex_id": "88283082abfffff",
-    "center": {
-      "lat": 37.784145,
-      "lon": -122.404849
-    },
-    "stress_score": 5.25,
-    "breakdown": {
-      "work_zone_score": 1.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1372,
-      "weather_score": 0.3,
-      "intersection_score": 0.98,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 6,
-      "active_planned_events": 0,
-      "traffic_segments": 46
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853154+00:00"
+    "computed_at": "2026-12-31T01:24:26.848877+00:00"
   },
   {
     "hex_id": "8828308287fffff",
@@ -149,11 +149,11 @@
       "lat": 37.78175,
       "lon": -122.415245
     },
-    "stress_score": 5.24,
+    "stress_score": 5.34,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1138,
+      "congestion_score": 0.1534,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -165,31 +165,31 @@
       "traffic_segments": 47
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852873+00:00"
+    "computed_at": "2026-12-31T01:24:26.848520+00:00"
   },
   {
-    "hex_id": "88283082b5fffff",
+    "hex_id": "88283082abfffff",
     "center": {
-      "lat": 37.798219,
-      "lon": -122.409192
+      "lat": 37.784145,
+      "lon": -122.404849
     },
-    "stress_score": 5.24,
+    "stress_score": 5.33,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1138,
+      "congestion_score": 0.1691,
       "weather_score": 0.3,
-      "intersection_score": 1.0,
+      "intersection_score": 0.98,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
-      "active_work_zones": 7,
+      "active_work_zones": 6,
       "active_planned_events": 0,
-      "traffic_segments": 21
+      "traffic_segments": 46
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853241+00:00"
+    "computed_at": "2026-12-31T01:24:26.848828+00:00"
   },
   {
     "hex_id": "8828308285fffff",
@@ -197,11 +197,11 @@
       "lat": 37.77591,
       "lon": -122.407876
     },
-    "stress_score": 4.82,
+    "stress_score": 4.99,
     "breakdown": {
       "work_zone_score": 0.7797,
       "incident_score": 0.0,
-      "congestion_score": 0.1284,
+      "congestion_score": 0.1974,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -213,7 +213,7 @@
       "traffic_segments": 50
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852835+00:00"
+    "computed_at": "2026-12-31T01:24:26.848480+00:00"
   },
   {
     "hex_id": "88283082c1fffff",
@@ -221,11 +221,11 @@
       "lat": 37.751202,
       "lon": -122.416953
     },
-    "stress_score": 4.69,
+    "stress_score": 4.8,
     "breakdown": {
       "work_zone_score": 0.7289,
       "incident_score": 0.0,
-      "congestion_score": 0.1212,
+      "congestion_score": 0.1652,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -237,31 +237,7 @@
       "traffic_segments": 25
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853317+00:00"
-  },
-  {
-    "hex_id": "8828308283fffff",
-    "center": {
-      "lat": 37.779355,
-      "lon": -122.42564
-    },
-    "stress_score": 4.56,
-    "breakdown": {
-      "work_zone_score": 0.5916,
-      "incident_score": 0.0,
-      "congestion_score": 0.1831,
-      "weather_score": 0.3,
-      "intersection_score": 1.0,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 1,
-      "active_planned_events": 0,
-      "traffic_segments": 32
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852810+00:00"
+    "computed_at": "2026-12-31T01:24:26.849023+00:00"
   },
   {
     "hex_id": "882830828bfffff",
@@ -269,11 +245,11 @@
       "lat": 37.77112,
       "lon": -122.428665
     },
-    "stress_score": 4.53,
+    "stress_score": 4.79,
     "breakdown": {
       "work_zone_score": 0.6215,
       "incident_score": 0.0,
-      "congestion_score": 0.1453,
+      "congestion_score": 0.2505,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -285,7 +261,31 @@
       "traffic_segments": 38
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852902+00:00"
+    "computed_at": "2026-12-31T01:24:26.848554+00:00"
+  },
+  {
+    "hex_id": "8828308283fffff",
+    "center": {
+      "lat": 37.779355,
+      "lon": -122.42564
+    },
+    "stress_score": 4.75,
+    "breakdown": {
+      "work_zone_score": 0.5916,
+      "incident_score": 0.0,
+      "congestion_score": 0.2578,
+      "weather_score": 0.3,
+      "intersection_score": 1.0,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 1,
+      "active_planned_events": 0,
+      "traffic_segments": 32
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848449+00:00"
   },
   {
     "hex_id": "88283082c9fffff",
@@ -293,11 +293,11 @@
       "lat": 37.742965,
       "lon": -122.419978
     },
-    "stress_score": 4.1,
+    "stress_score": 4.19,
     "breakdown": {
       "work_zone_score": 0.862,
       "incident_score": 0.0,
-      "congestion_score": 0.1194,
+      "congestion_score": 0.1561,
       "weather_score": 0.3,
       "intersection_score": 0.6525,
       "planned_event_score": 0.0
@@ -309,7 +309,7 @@
       "traffic_segments": 18
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853363+00:00"
+    "computed_at": "2026-12-31T01:24:26.849074+00:00"
   },
   {
     "hex_id": "8828309563fffff",
@@ -317,11 +317,11 @@
       "lat": 37.712408,
       "lon": -122.421684
     },
-    "stress_score": 4.05,
+    "stress_score": 4.17,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.5273,
+      "congestion_score": 0.5736,
       "weather_score": 0.3,
       "intersection_score": 0.11,
       "planned_event_score": 0.0
@@ -333,7 +333,7 @@
       "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854546+00:00"
+    "computed_at": "2026-12-31T01:24:26.850489+00:00"
   },
   {
     "hex_id": "88283082e3fffff",
@@ -341,11 +341,11 @@
       "lat": 37.770068,
       "lon": -122.400507
     },
-    "stress_score": 3.92,
+    "stress_score": 4.07,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1004,
+      "congestion_score": 0.1611,
       "weather_score": 0.3,
       "intersection_score": 0.4825,
       "planned_event_score": 0.0
@@ -357,31 +357,7 @@
       "traffic_segments": 27
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853499+00:00"
-  },
-  {
-    "hex_id": "88283095e9fffff",
-    "center": {
-      "lat": 37.739219,
-      "lon": -122.468902
-    },
-    "stress_score": 3.86,
-    "breakdown": {
-      "work_zone_score": 0.8446,
-      "incident_score": 0.0,
-      "congestion_score": 0.1075,
-      "weather_score": 0.3,
-      "intersection_score": 0.585,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 1,
-      "active_planned_events": 0,
-      "traffic_segments": 16
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.855068+00:00"
+    "computed_at": "2026-12-31T01:24:26.849234+00:00"
   },
   {
     "hex_id": "88283082b7fffff",
@@ -389,11 +365,11 @@
       "lat": 37.804058,
       "lon": -122.416563
     },
-    "stress_score": 3.84,
+    "stress_score": 3.99,
     "breakdown": {
       "work_zone_score": 0.3412,
       "incident_score": 0.0,
-      "congestion_score": 0.1052,
+      "congestion_score": 0.1673,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -405,55 +381,55 @@
       "traffic_segments": 40
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853259+00:00"
+    "computed_at": "2026-12-31T01:24:26.848953+00:00"
   },
   {
-    "hex_id": "88283095ddfffff",
+    "hex_id": "88283095e9fffff",
     "center": {
-      "lat": 37.737855,
-      "lon": -122.507424
+      "lat": 37.739219,
+      "lon": -122.468902
     },
-    "stress_score": 3.48,
+    "stress_score": 3.96,
     "breakdown": {
-      "work_zone_score": 0.8441,
+      "work_zone_score": 0.8446,
       "incident_score": 0.0,
-      "congestion_score": 0.2412,
+      "congestion_score": 0.1462,
       "weather_score": 0.3,
-      "intersection_score": 0.2975,
+      "intersection_score": 0.585,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 1,
       "active_planned_events": 0,
-      "traffic_segments": 8
+      "traffic_segments": 16
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854977+00:00"
+    "computed_at": "2026-12-31T01:24:26.851067+00:00"
   },
   {
-    "hex_id": "88283095e3fffff",
+    "hex_id": "88283082e7fffff",
     "center": {
-      "lat": 37.753294,
-      "lon": -122.47325
+      "lat": 37.772462,
+      "lon": -122.39011
     },
-    "stress_score": 3.41,
+    "stress_score": 3.6,
     "breakdown": {
-      "work_zone_score": 1.0,
+      "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.07,
+      "congestion_score": 0.3,
       "weather_score": 0.3,
-      "intersection_score": 0.31,
+      "intersection_score": 0.9975,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
-      "active_work_zones": 5,
+      "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 4
+      "traffic_segments": 3
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.855035+00:00"
+    "computed_at": "2026-12-31T01:24:26.849252+00:00"
   },
   {
     "hex_id": "8828308295fffff",
@@ -461,11 +437,11 @@
       "lat": 37.785194,
       "lon": -122.43301
     },
-    "stress_score": 3.39,
+    "stress_score": 3.48,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.2111,
+      "congestion_score": 0.2467,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -477,7 +453,31 @@
       "traffic_segments": 18
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852982+00:00"
+    "computed_at": "2026-12-31T01:24:26.848640+00:00"
+  },
+  {
+    "hex_id": "88283095ddfffff",
+    "center": {
+      "lat": 37.737855,
+      "lon": -122.507424
+    },
+    "stress_score": 3.48,
+    "breakdown": {
+      "work_zone_score": 0.8441,
+      "incident_score": 0.0,
+      "congestion_score": 0.2413,
+      "weather_score": 0.3,
+      "intersection_score": 0.2975,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 1,
+      "active_planned_events": 0,
+      "traffic_segments": 8
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850961+00:00"
   },
   {
     "hex_id": "8828308299fffff",
@@ -485,11 +485,11 @@
       "lat": 37.774562,
       "lon": -122.446428
     },
-    "stress_score": 3.39,
+    "stress_score": 3.47,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.2115,
+      "congestion_score": 0.243,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -501,7 +501,7 @@
       "traffic_segments": 20
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853000+00:00"
+    "computed_at": "2026-12-31T01:24:26.848663+00:00"
   },
   {
     "hex_id": "88283082bdfffff",
@@ -509,11 +509,11 @@
       "lat": 37.789985,
       "lon": -122.412219
     },
-    "stress_score": 3.28,
+    "stress_score": 3.44,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1697,
+      "congestion_score": 0.2336,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -525,31 +525,199 @@
       "traffic_segments": 36
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853301+00:00"
+    "computed_at": "2026-12-31T01:24:26.849003+00:00"
   },
   {
-    "hex_id": "8828309515fffff",
+    "hex_id": "88283082ebfffff",
     "center": {
-      "lat": 37.72754,
-      "lon": -122.454169
+      "lat": 37.761832,
+      "lon": -122.403534
     },
-    "stress_score": 3.24,
+    "stress_score": 3.43,
     "breakdown": {
-      "work_zone_score": 0.533,
+      "work_zone_score": 0.5864,
       "incident_score": 0.0,
-      "congestion_score": 0.1606,
+      "congestion_score": 0.1811,
       "weather_score": 0.3,
-      "intersection_score": 0.5425,
+      "intersection_score": 0.5525,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
-      "active_work_zones": 2,
+      "active_work_zones": 1,
       "active_planned_events": 0,
-      "traffic_segments": 17
+      "traffic_segments": 18
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854267+00:00"
+    "computed_at": "2026-12-31T01:24:26.849312+00:00"
+  },
+  {
+    "hex_id": "88283095e3fffff",
+    "center": {
+      "lat": 37.753294,
+      "lon": -122.47325
+    },
+    "stress_score": 3.43,
+    "breakdown": {
+      "work_zone_score": 1.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0775,
+      "weather_score": 0.3,
+      "intersection_score": 0.31,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 5,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.851029+00:00"
+  },
+  {
+    "hex_id": "88283082a9fffff",
+    "center": {
+      "lat": 37.778304,
+      "lon": -122.397479
+    },
+    "stress_score": 3.36,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.2018,
+      "weather_score": 0.3,
+      "intersection_score": 1.0,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 39
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848786+00:00"
+  },
+  {
+    "hex_id": "8828308289fffff",
+    "center": {
+      "lat": 37.765279,
+      "lon": -122.421296
+    },
+    "stress_score": 3.32,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.2047,
+      "weather_score": 0.3,
+      "intersection_score": 0.9775,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 36
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848535+00:00"
+  },
+  {
+    "hex_id": "882830829dfffff",
+    "center": {
+      "lat": 37.776959,
+      "lon": -122.436035
+    },
+    "stress_score": 3.32,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1853,
+      "weather_score": 0.3,
+      "intersection_score": 1.0,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 34
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848685+00:00"
+  },
+  {
+    "hex_id": "88283082c3fffff",
+    "center": {
+      "lat": 37.757043,
+      "lon": -122.424321
+    },
+    "stress_score": 3.32,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.3,
+      "weather_score": 0.3,
+      "intersection_score": 0.8825,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 1
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849033+00:00"
+  },
+  {
+    "hex_id": "88283082b3fffff",
+    "center": {
+      "lat": 37.801662,
+      "lon": -122.42696
+    },
+    "stress_score": 3.31,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1804,
+      "weather_score": 0.3,
+      "intersection_score": 1.0,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 28
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848890+00:00"
+  },
+  {
+    "hex_id": "8828308291fffff",
+    "center": {
+      "lat": 37.782797,
+      "lon": -122.443404
+    },
+    "stress_score": 3.3,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1896,
+      "weather_score": 0.3,
+      "intersection_score": 0.985,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 25
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848617+00:00"
   },
   {
     "hex_id": "8828309511fffff",
@@ -573,103 +741,31 @@
       "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854238+00:00"
+    "computed_at": "2026-12-31T01:24:26.850110+00:00"
   },
   {
-    "hex_id": "88283082a9fffff",
+    "hex_id": "88283082e1fffff",
     "center": {
-      "lat": 37.778304,
-      "lon": -122.397479
+      "lat": 37.764226,
+      "lon": -122.393138
     },
-    "stress_score": 3.21,
+    "stress_score": 3.18,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1392,
+      "congestion_score": 0.1667,
       "weather_score": 0.3,
-      "intersection_score": 1.0,
+      "intersection_score": 0.96,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 38
+      "traffic_segments": 39
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853117+00:00"
-  },
-  {
-    "hex_id": "88283082c3fffff",
-    "center": {
-      "lat": 37.757043,
-      "lon": -122.424321
-    },
-    "stress_score": 3.17,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.24,
-      "weather_score": 0.3,
-      "intersection_score": 0.8825,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 1
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853327+00:00"
-  },
-  {
-    "hex_id": "88283082ebfffff",
-    "center": {
-      "lat": 37.761832,
-      "lon": -122.403534
-    },
-    "stress_score": 3.17,
-    "breakdown": {
-      "work_zone_score": 0.5864,
-      "incident_score": 0.0,
-      "congestion_score": 0.0778,
-      "weather_score": 0.3,
-      "intersection_score": 0.5525,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 1,
-      "active_planned_events": 0,
-      "traffic_segments": 18
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853542+00:00"
-  },
-  {
-    "hex_id": "8828308289fffff",
-    "center": {
-      "lat": 37.765279,
-      "lon": -122.421296
-    },
-    "stress_score": 3.16,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1444,
-      "weather_score": 0.3,
-      "intersection_score": 0.9775,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 36
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852886+00:00"
+    "computed_at": "2026-12-31T01:24:26.849197+00:00"
   },
   {
     "hex_id": "88283095e1fffff",
@@ -677,11 +773,11 @@
       "lat": 37.747456,
       "lon": -122.465882
     },
-    "stress_score": 3.16,
+    "stress_score": 3.18,
     "breakdown": {
       "work_zone_score": 1.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0817,
+      "congestion_score": 0.09,
       "weather_score": 0.3,
       "intersection_score": 0.2,
       "planned_event_score": 0.0
@@ -693,79 +789,7 @@
       "traffic_segments": 12
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.855009+00:00"
-  },
-  {
-    "hex_id": "8828308291fffff",
-    "center": {
-      "lat": 37.782797,
-      "lon": -122.443404
-    },
-    "stress_score": 3.14,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.126,
-      "weather_score": 0.3,
-      "intersection_score": 0.985,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 25
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852960+00:00"
-  },
-  {
-    "hex_id": "88283082b3fffff",
-    "center": {
-      "lat": 37.801662,
-      "lon": -122.42696
-    },
-    "stress_score": 3.13,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1075,
-      "weather_score": 0.3,
-      "intersection_score": 1.0,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 28
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853206+00:00"
-  },
-  {
-    "hex_id": "882830829dfffff",
-    "center": {
-      "lat": 37.776959,
-      "lon": -122.436035
-    },
-    "stress_score": 3.12,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1044,
-      "weather_score": 0.3,
-      "intersection_score": 1.0,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 34
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853026+00:00"
+    "computed_at": "2026-12-31T01:24:26.850997+00:00"
   },
   {
     "hex_id": "88283082a1fffff",
@@ -773,11 +797,11 @@
       "lat": 37.786539,
       "lon": -122.394451
     },
-    "stress_score": 3.11,
+    "stress_score": 3.17,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0982,
+      "congestion_score": 0.1227,
       "weather_score": 0.3,
       "intersection_score": 1.0,
       "planned_event_score": 0.0
@@ -789,7 +813,7 @@
       "traffic_segments": 62
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853041+00:00"
+    "computed_at": "2026-12-31T01:24:26.848701+00:00"
   },
   {
     "hex_id": "8828308769fffff",
@@ -797,11 +821,11 @@
       "lat": 37.796868,
       "lon": -122.447752
     },
-    "stress_score": 3.08,
+    "stress_score": 3.15,
     "breakdown": {
       "work_zone_score": 0.4242,
       "incident_score": 0.0,
-      "congestion_score": 0.1124,
+      "congestion_score": 0.141,
       "weather_score": 0.3,
       "intersection_score": 0.6175,
       "planned_event_score": 0.0
@@ -813,7 +837,31 @@
       "traffic_segments": 21
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853937+00:00"
+    "computed_at": "2026-12-31T01:24:26.849767+00:00"
+  },
+  {
+    "hex_id": "88283095b5fffff",
+    "center": {
+      "lat": 37.781437,
+      "lon": -122.48195
+    },
+    "stress_score": 3.08,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.156,
+      "weather_score": 0.3,
+      "intersection_score": 0.9325,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 10
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850775+00:00"
   },
   {
     "hex_id": "882830953bfffff",
@@ -837,7 +885,31 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854438+00:00"
+    "computed_at": "2026-12-31T01:24:26.850358+00:00"
+  },
+  {
+    "hex_id": "8828309515fffff",
+    "center": {
+      "lat": 37.72754,
+      "lon": -122.454169
+    },
+    "stress_score": 3.06,
+    "breakdown": {
+      "work_zone_score": 0.533,
+      "incident_score": 0.0,
+      "congestion_score": 0.0888,
+      "weather_score": 0.3,
+      "intersection_score": 0.5425,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 2,
+      "active_planned_events": 0,
+      "traffic_segments": 17
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850142+00:00"
   },
   {
     "hex_id": "8828308749fffff",
@@ -849,7 +921,7 @@
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.2133,
+      "congestion_score": 0.2153,
       "weather_score": 0.3,
       "intersection_score": 0.8575,
       "planned_event_score": 0.0
@@ -861,7 +933,7 @@
       "traffic_segments": 30
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853829+00:00"
+    "computed_at": "2026-12-31T01:24:26.849638+00:00"
   },
   {
     "hex_id": "882830959dfffff",
@@ -869,11 +941,11 @@
       "lat": 37.760163,
       "lon": -122.50876
     },
-    "stress_score": 3.04,
+    "stress_score": 3.02,
     "breakdown": {
       "work_zone_score": 0.8319,
       "incident_score": 0.0,
-      "congestion_score": 0.155,
+      "congestion_score": 0.149,
       "weather_score": 0.3,
       "intersection_score": 0.2175,
       "planned_event_score": 0.0
@@ -885,103 +957,7 @@
       "traffic_segments": 10
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854715+00:00"
-  },
-  {
-    "hex_id": "88283082e1fffff",
-    "center": {
-      "lat": 37.764226,
-      "lon": -122.393138
-    },
-    "stress_score": 3.01,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1003,
-      "weather_score": 0.3,
-      "intersection_score": 0.96,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 39
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853468+00:00"
-  },
-  {
-    "hex_id": "882830876dfffff",
-    "center": {
-      "lat": 37.799266,
-      "lon": -122.437357
-    },
-    "stress_score": 3.01,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.2,
-      "weather_score": 0.3,
-      "intersection_score": 0.86,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 16
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853954+00:00"
-  },
-  {
-    "hex_id": "88283095b5fffff",
-    "center": {
-      "lat": 37.781437,
-      "lon": -122.48195
-    },
-    "stress_score": 2.99,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.12,
-      "weather_score": 0.3,
-      "intersection_score": 0.9325,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 10
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854805+00:00"
-  },
-  {
-    "hex_id": "88283082e7fffff",
-    "center": {
-      "lat": 37.772462,
-      "lon": -122.39011
-    },
-    "stress_score": 2.85,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0,
-      "weather_score": 0.3,
-      "intersection_score": 0.9975,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 2
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853516+00:00"
+    "computed_at": "2026-12-31T01:24:26.850670+00:00"
   },
   {
     "hex_id": "8828308211fffff",
@@ -989,11 +965,11 @@
       "lat": 37.741909,
       "lon": -122.391826
     },
-    "stress_score": 2.83,
+    "stress_score": 3.0,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0986,
+      "congestion_score": 0.1657,
       "weather_score": 0.3,
       "intersection_score": 0.89,
       "planned_event_score": 0.0
@@ -1005,31 +981,7 @@
       "traffic_segments": 7
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852471+00:00"
-  },
-  {
-    "hex_id": "8828308219fffff",
-    "center": {
-      "lat": 37.733672,
-      "lon": -122.394853
-    },
-    "stress_score": 2.83,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1285,
-      "weather_score": 0.3,
-      "intersection_score": 0.86,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 13
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852508+00:00"
+    "computed_at": "2026-12-31T01:24:26.848033+00:00"
   },
   {
     "hex_id": "88283082d5fffff",
@@ -1037,11 +989,11 @@
       "lat": 37.762884,
       "lon": -122.431689
     },
-    "stress_score": 2.79,
+    "stress_score": 2.97,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0959,
+      "congestion_score": 0.1676,
       "weather_score": 0.3,
       "intersection_score": 0.875,
       "planned_event_score": 0.0
@@ -1053,21 +1005,21 @@
       "traffic_segments": 17
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853410+00:00"
+    "computed_at": "2026-12-31T01:24:26.849129+00:00"
   },
   {
-    "hex_id": "882830829bfffff",
+    "hex_id": "8828308219fffff",
     "center": {
-      "lat": 37.780399,
-      "lon": -122.453797
+      "lat": 37.733672,
+      "lon": -122.394853
     },
-    "stress_score": 2.78,
+    "stress_score": 2.87,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1469,
+      "congestion_score": 0.1423,
       "weather_score": 0.3,
-      "intersection_score": 0.8225,
+      "intersection_score": 0.86,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -1077,559 +1029,7 @@
       "traffic_segments": 13
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853010+00:00"
-  },
-  {
-    "hex_id": "8828309501fffff",
-    "center": {
-      "lat": 37.715857,
-      "lon": -122.439437
-    },
-    "stress_score": 2.77,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1458,
-      "weather_score": 0.3,
-      "intersection_score": 0.8175,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 12
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854168+00:00"
-  },
-  {
-    "hex_id": "88283082a7fffff",
-    "center": {
-      "lat": 37.794773,
-      "lon": -122.391422
-    },
-    "stress_score": 2.7,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1332,
-      "weather_score": 0.3,
-      "intersection_score": 0.8025,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 19
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853107+00:00"
-  },
-  {
-    "hex_id": "88283095adfffff",
-    "center": {
-      "lat": 37.763928,
-      "lon": -122.459841
-    },
-    "stress_score": 2.65,
-    "breakdown": {
-      "work_zone_score": 0.104,
-      "incident_score": 0.0,
-      "congestion_score": 0.128,
-      "weather_score": 0.3,
-      "intersection_score": 0.7,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 1,
-      "active_planned_events": 0,
-      "traffic_segments": 20
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854782+00:00"
-  },
-  {
-    "hex_id": "8828309513fffff",
-    "center": {
-      "lat": 37.730981,
-      "lon": -122.471921
-    },
-    "stress_score": 2.64,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1106,
-      "weather_score": 0.3,
-      "intersection_score": 0.8,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 17
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854250+00:00"
-  },
-  {
-    "hex_id": "88283095ebfffff",
-    "center": {
-      "lat": 37.745057,
-      "lon": -122.476269
-    },
-    "stress_score": 2.61,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0989,
-      "weather_score": 0.3,
-      "intersection_score": 0.8025,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 9
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.855078+00:00"
-  },
-  {
-    "hex_id": "88283082cbfffff",
-    "center": {
-      "lat": 37.748807,
-      "lon": -122.427345
-    },
-    "stress_score": 2.6,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1567,
-      "weather_score": 0.3,
-      "intersection_score": 0.74,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 24
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853372+00:00"
-  },
-  {
-    "hex_id": "8828308217fffff",
-    "center": {
-      "lat": 37.750146,
-      "lon": -122.388798
-    },
-    "stress_score": 2.58,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0585,
-      "weather_score": 0.3,
-      "intersection_score": 0.8275,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 27
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852500+00:00"
-  },
-  {
-    "hex_id": "88283082bbfffff",
-    "center": {
-      "lat": 37.793428,
-      "lon": -122.429986
-    },
-    "stress_score": 2.57,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1331,
-      "weather_score": 0.3,
-      "intersection_score": 0.7525,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 13
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853289+00:00"
-  },
-  {
-    "hex_id": "8828309583fffff",
-    "center": {
-      "lat": 37.762565,
-      "lon": -122.498375
-    },
-    "stress_score": 2.55,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0713,
-      "weather_score": 0.3,
-      "intersection_score": 0.805,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 16
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854607+00:00"
-  },
-  {
-    "hex_id": "8828309503fffff",
-    "center": {
-      "lat": 37.721699,
-      "lon": -122.446803
-    },
-    "stress_score": 2.54,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1071,
-      "weather_score": 0.3,
-      "intersection_score": 0.765,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 24
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854178+00:00"
-  },
-  {
-    "hex_id": "8828309507fffff",
-    "center": {
-      "lat": 37.724095,
-      "lon": -122.436415
-    },
-    "stress_score": 2.53,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0667,
-      "weather_score": 0.3,
-      "intersection_score": 0.8,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 12
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854197+00:00"
-  },
-  {
-    "hex_id": "88283095b1fffff",
-    "center": {
-      "lat": 37.779036,
-      "lon": -122.492339
-    },
-    "stress_score": 2.51,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1936,
-      "weather_score": 0.3,
-      "intersection_score": 0.6675,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 11
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854791+00:00"
-  },
-  {
-    "hex_id": "8828308253fffff",
-    "center": {
-      "lat": 37.725434,
-      "lon": -122.397879
-    },
-    "stress_score": 2.49,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0989,
-      "weather_score": 0.3,
-      "intersection_score": 0.755,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 19
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852645+00:00"
-  },
-  {
-    "hex_id": "88283080c9fffff",
-    "center": {
-      "lat": 37.800614,
-      "lon": -122.398793
-    },
-    "stress_score": 2.47,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0933,
-      "weather_score": 0.3,
-      "intersection_score": 0.75,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 12
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852288+00:00"
-  },
-  {
-    "hex_id": "8828309557fffff",
-    "center": {
-      "lat": 37.711063,
-      "lon": -122.460209
-    },
-    "stress_score": 2.44,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0729,
-      "weather_score": 0.3,
-      "intersection_score": 0.7575,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 28
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854501+00:00"
-  },
-  {
-    "hex_id": "882830951bfffff",
-    "center": {
-      "lat": 37.722744,
-      "lon": -122.47494
-    },
-    "stress_score": 2.42,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1911,
-      "weather_score": 0.3,
-      "intersection_score": 0.6325,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 9
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854295+00:00"
-  },
-  {
-    "hex_id": "8828309585fffff",
-    "center": {
-      "lat": 37.75913,
-      "lon": -122.480619
-    },
-    "stress_score": 2.4,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0946,
-      "weather_score": 0.3,
-      "intersection_score": 0.72,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 13
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854616+00:00"
-  },
-  {
-    "hex_id": "88283082c7fffff",
-    "center": {
-      "lat": 37.759438,
-      "lon": -122.413928
-    },
-    "stress_score": 2.38,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0867,
-      "weather_score": 0.3,
-      "intersection_score": 0.7225,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 3
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853346+00:00"
-  },
-  {
-    "hex_id": "882830953dfffff",
-    "center": {
-      "lat": 37.732333,
-      "lon": -122.433392
-    },
-    "stress_score": 2.34,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0712,
-      "weather_score": 0.3,
-      "intersection_score": 0.7225,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 41
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854447+00:00"
-  },
-  {
-    "hex_id": "88283095c3fffff",
-    "center": {
-      "lat": 37.740257,
-      "lon": -122.497041
-    },
-    "stress_score": 2.34,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0911,
-      "weather_score": 0.3,
-      "intersection_score": 0.7025,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 9
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854857+00:00"
-  },
-  {
-    "hex_id": "88283082c5fffff",
-    "center": {
-      "lat": 37.753596,
-      "lon": -122.40656
-    },
-    "stress_score": 2.33,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0712,
-      "weather_score": 0.3,
-      "intersection_score": 0.715,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 24
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853339+00:00"
-  },
-  {
-    "hex_id": "8828309581fffff",
-    "center": {
-      "lat": 37.75673,
-      "lon": -122.491006
-    },
-    "stress_score": 2.32,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.185,
-      "weather_score": 0.3,
-      "intersection_score": 0.6,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854598+00:00"
-  },
-  {
-    "hex_id": "88283095a3fffff",
-    "center": {
-      "lat": 37.775602,
-      "lon": -122.474579
-    },
-    "stress_score": 2.3,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1744,
-      "weather_score": 0.3,
-      "intersection_score": 0.6,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 18
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854733+00:00"
+    "computed_at": "2026-12-31T01:24:26.848079+00:00"
   },
   {
     "hex_id": "88283082edfffff",
@@ -1637,11 +1037,11 @@
       "lat": 37.758382,
       "lon": -122.38577
     },
-    "stress_score": 2.27,
+    "stress_score": 2.85,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0975,
+      "congestion_score": 0.33,
       "weather_score": 0.3,
       "intersection_score": 0.665,
       "planned_event_score": 0.0
@@ -1653,31 +1053,391 @@
       "traffic_segments": 4
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853549+00:00"
+    "computed_at": "2026-12-31T01:24:26.849322+00:00"
   },
   {
-    "hex_id": "88283082adfffff",
+    "hex_id": "882830876dfffff",
     "center": {
-      "lat": 37.780697,
-      "lon": -122.387081
+      "lat": 37.799266,
+      "lon": -122.437357
     },
-    "stress_score": 2.25,
+    "stress_score": 2.85,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.2145,
+      "congestion_score": 0.135,
       "weather_score": 0.3,
-      "intersection_score": 0.54,
+      "intersection_score": 0.86,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
+      "traffic_segments": 16
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849789+00:00"
+  },
+  {
+    "hex_id": "8828309513fffff",
+    "center": {
+      "lat": 37.730981,
+      "lon": -122.471921
+    },
+    "stress_score": 2.75,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1576,
+      "weather_score": 0.3,
+      "intersection_score": 0.8,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 17
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850122+00:00"
+  },
+  {
+    "hex_id": "882830829bfffff",
+    "center": {
+      "lat": 37.780399,
+      "lon": -122.453797
+    },
+    "stress_score": 2.74,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.13,
+      "weather_score": 0.3,
+      "intersection_score": 0.8225,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 13
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848673+00:00"
+  },
+  {
+    "hex_id": "88283082a7fffff",
+    "center": {
+      "lat": 37.794773,
+      "lon": -122.391422
+    },
+    "stress_score": 2.74,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1495,
+      "weather_score": 0.3,
+      "intersection_score": 0.8025,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 19
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848774+00:00"
+  },
+  {
+    "hex_id": "8828308217fffff",
+    "center": {
+      "lat": 37.750146,
+      "lon": -122.388798
+    },
+    "stress_score": 2.7,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1067,
+      "weather_score": 0.3,
+      "intersection_score": 0.8275,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 27
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848068+00:00"
+  },
+  {
+    "hex_id": "8828309501fffff",
+    "center": {
+      "lat": 37.715857,
+      "lon": -122.439437
+    },
+    "stress_score": 2.7,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.12,
+      "weather_score": 0.3,
+      "intersection_score": 0.8175,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 12
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850028+00:00"
+  },
+  {
+    "hex_id": "8828309507fffff",
+    "center": {
+      "lat": 37.724095,
+      "lon": -122.436415
+    },
+    "stress_score": 2.68,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1292,
+      "weather_score": 0.3,
+      "intersection_score": 0.8,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 12
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850060+00:00"
+  },
+  {
+    "hex_id": "88283082cbfffff",
+    "center": {
+      "lat": 37.748807,
+      "lon": -122.427345
+    },
+    "stress_score": 2.66,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1783,
+      "weather_score": 0.3,
+      "intersection_score": 0.74,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 24
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849085+00:00"
+  },
+  {
+    "hex_id": "88283095adfffff",
+    "center": {
+      "lat": 37.763928,
+      "lon": -122.459841
+    },
+    "stress_score": 2.65,
+    "breakdown": {
+      "work_zone_score": 0.104,
+      "incident_score": 0.0,
+      "congestion_score": 0.129,
+      "weather_score": 0.3,
+      "intersection_score": 0.7,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 1,
+      "active_planned_events": 0,
       "traffic_segments": 20
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853163+00:00"
+    "computed_at": "2026-12-31T01:24:26.850746+00:00"
+  },
+  {
+    "hex_id": "88283080c9fffff",
+    "center": {
+      "lat": 37.800614,
+      "lon": -122.398793
+    },
+    "stress_score": 2.62,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1525,
+      "weather_score": 0.3,
+      "intersection_score": 0.75,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 12
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.847800+00:00"
+  },
+  {
+    "hex_id": "88283082bbfffff",
+    "center": {
+      "lat": 37.793428,
+      "lon": -122.429986
+    },
+    "stress_score": 2.6,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1454,
+      "weather_score": 0.3,
+      "intersection_score": 0.7525,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 13
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848990+00:00"
+  },
+  {
+    "hex_id": "8828309503fffff",
+    "center": {
+      "lat": 37.721699,
+      "lon": -122.446803
+    },
+    "stress_score": 2.6,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1321,
+      "weather_score": 0.3,
+      "intersection_score": 0.765,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 24
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850040+00:00"
+  },
+  {
+    "hex_id": "8828309583fffff",
+    "center": {
+      "lat": 37.762565,
+      "lon": -122.498375
+    },
+    "stress_score": 2.59,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0863,
+      "weather_score": 0.3,
+      "intersection_score": 0.805,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 16
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850558+00:00"
+  },
+  {
+    "hex_id": "88283095ebfffff",
+    "center": {
+      "lat": 37.745057,
+      "lon": -122.476269
+    },
+    "stress_score": 2.59,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0878,
+      "weather_score": 0.3,
+      "intersection_score": 0.8025,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 9
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.851077+00:00"
+  },
+  {
+    "hex_id": "88283082c7fffff",
+    "center": {
+      "lat": 37.759438,
+      "lon": -122.413928
+    },
+    "stress_score": 2.58,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1667,
+      "weather_score": 0.3,
+      "intersection_score": 0.7225,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 3
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849054+00:00"
+  },
+  {
+    "hex_id": "8828309557fffff",
+    "center": {
+      "lat": 37.711063,
+      "lon": -122.460209
+    },
+    "stress_score": 2.58,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.13,
+      "weather_score": 0.3,
+      "intersection_score": 0.7575,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 28
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850436+00:00"
   },
   {
     "hex_id": "88283095c1fffff",
@@ -1685,11 +1445,11 @@
       "lat": 37.73442,
       "lon": -122.489673
     },
-    "stress_score": 2.25,
+    "stress_score": 2.54,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.05,
+      "congestion_score": 0.167,
       "weather_score": 0.3,
       "intersection_score": 0.705,
       "planned_event_score": 0.0
@@ -1701,31 +1461,7 @@
       "traffic_segments": 10
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854849+00:00"
-  },
-  {
-    "hex_id": "882830821dfffff",
-    "center": {
-      "lat": 37.736064,
-      "lon": -122.384459
-    },
-    "stress_score": 2.22,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.105,
-      "weather_score": 0.3,
-      "intersection_score": 0.6375,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852526+00:00"
+    "computed_at": "2026-12-31T01:24:26.850827+00:00"
   },
   {
     "hex_id": "88283080cbfffff",
@@ -1733,11 +1469,11 @@
       "lat": 37.806453,
       "lon": -122.406164
     },
-    "stress_score": 2.21,
+    "stress_score": 2.5,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1217,
+      "congestion_score": 0.2363,
       "weather_score": 0.3,
       "intersection_score": 0.62,
       "planned_event_score": 0.0
@@ -1746,24 +1482,24 @@
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 18
+      "traffic_segments": 19
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852299+00:00"
+    "computed_at": "2026-12-31T01:24:26.847813+00:00"
   },
   {
-    "hex_id": "88283082d1fffff",
+    "hex_id": "88283095b1fffff",
     "center": {
-      "lat": 37.760487,
-      "lon": -122.442081
+      "lat": 37.779036,
+      "lon": -122.492339
     },
-    "stress_score": 2.2,
+    "stress_score": 2.49,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1191,
+      "congestion_score": 0.1827,
       "weather_score": 0.3,
-      "intersection_score": 0.6175,
+      "intersection_score": 0.6675,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -1773,55 +1509,199 @@
       "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853389+00:00"
+    "computed_at": "2026-12-31T01:24:26.850757+00:00"
   },
   {
-    "hex_id": "88283082d3fffff",
+    "hex_id": "8828309585fffff",
     "center": {
-      "lat": 37.766326,
-      "lon": -122.44945
+      "lat": 37.75913,
+      "lon": -122.480619
     },
-    "stress_score": 2.2,
+    "stress_score": 2.47,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.16,
+      "congestion_score": 0.1246,
       "weather_score": 0.3,
-      "intersection_score": 0.575,
+      "intersection_score": 0.72,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 24
+      "traffic_segments": 13
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853399+00:00"
+    "computed_at": "2026-12-31T01:24:26.850568+00:00"
   },
   {
-    "hex_id": "88283082d7fffff",
+    "hex_id": "882830953dfffff",
     "center": {
-      "lat": 37.768723,
-      "lon": -122.439058
+      "lat": 37.732333,
+      "lon": -122.433392
     },
-    "stress_score": 2.19,
+    "stress_score": 2.46,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1136,
+      "congestion_score": 0.1188,
       "weather_score": 0.3,
-      "intersection_score": 0.62,
+      "intersection_score": 0.7225,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 22
+      "traffic_segments": 41
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853419+00:00"
+    "computed_at": "2026-12-31T01:24:26.850371+00:00"
+  },
+  {
+    "hex_id": "88283095c3fffff",
+    "center": {
+      "lat": 37.740257,
+      "lon": -122.497041
+    },
+    "stress_score": 2.45,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1344,
+      "weather_score": 0.3,
+      "intersection_score": 0.7025,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 9
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850837+00:00"
+  },
+  {
+    "hex_id": "8828308253fffff",
+    "center": {
+      "lat": 37.725434,
+      "lon": -122.397879
+    },
+    "stress_score": 2.39,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0574,
+      "weather_score": 0.3,
+      "intersection_score": 0.755,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 19
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848249+00:00"
+  },
+  {
+    "hex_id": "882830950bfffff",
+    "center": {
+      "lat": 37.71346,
+      "lon": -122.449824
+    },
+    "stress_score": 2.38,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.2833,
+      "weather_score": 0.3,
+      "intersection_score": 0.525,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 3
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850077+00:00"
+  },
+  {
+    "hex_id": "882830951bfffff",
+    "center": {
+      "lat": 37.722744,
+      "lon": -122.47494
+    },
+    "stress_score": 2.38,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1767,
+      "weather_score": 0.3,
+      "intersection_score": 0.6325,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 9
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850173+00:00"
+  },
+  {
+    "hex_id": "88283095a3fffff",
+    "center": {
+      "lat": 37.775602,
+      "lon": -122.474579
+    },
+    "stress_score": 2.36,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.2,
+      "weather_score": 0.3,
+      "intersection_score": 0.6,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 18
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850690+00:00"
+  },
+  {
+    "hex_id": "8828309581fffff",
+    "center": {
+      "lat": 37.75673,
+      "lon": -122.491006
+    },
+    "stress_score": 2.35,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1975,
+      "weather_score": 0.3,
+      "intersection_score": 0.6,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850546+00:00"
   },
   {
     "hex_id": "88283095a7fffff",
@@ -1829,11 +1709,11 @@
       "lat": 37.778001,
       "lon": -122.464189
     },
-    "stress_score": 2.19,
+    "stress_score": 2.33,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.06,
+      "congestion_score": 0.1183,
       "weather_score": 0.3,
       "intersection_score": 0.67,
       "planned_event_score": 0.0
@@ -1845,103 +1725,79 @@
       "traffic_segments": 6
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854750+00:00"
+    "computed_at": "2026-12-31T01:24:26.850710+00:00"
   },
   {
-    "hex_id": "8828308297fffff",
+    "hex_id": "88283082c5fffff",
     "center": {
-      "lat": 37.791031,
-      "lon": -122.440381
+      "lat": 37.753596,
+      "lon": -122.40656
     },
-    "stress_score": 2.09,
+    "stress_score": 2.29,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1133,
+      "congestion_score": 0.0571,
       "weather_score": 0.3,
-      "intersection_score": 0.5775,
+      "intersection_score": 0.715,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 15
+      "traffic_segments": 24
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852991+00:00"
+    "computed_at": "2026-12-31T01:24:26.849045+00:00"
   },
   {
-    "hex_id": "882830821bfffff",
+    "hex_id": "88283082d3fffff",
     "center": {
-      "lat": 37.739516,
-      "lon": -122.402219
+      "lat": 37.766326,
+      "lon": -122.44945
     },
-    "stress_score": 2.07,
+    "stress_score": 2.28,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1659,
+      "congestion_score": 0.1933,
       "weather_score": 0.3,
-      "intersection_score": 0.52,
+      "intersection_score": 0.575,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 17
+      "traffic_segments": 24
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852518+00:00"
+    "computed_at": "2026-12-31T01:24:26.849118+00:00"
   },
   {
-    "hex_id": "88283095a5fffff",
+    "hex_id": "88283082d1fffff",
     "center": {
-      "lat": 37.772164,
-      "lon": -122.456819
+      "lat": 37.760487,
+      "lon": -122.442081
     },
-    "stress_score": 2.07,
+    "stress_score": 2.26,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1118,
+      "congestion_score": 0.1427,
       "weather_score": 0.3,
-      "intersection_score": 0.5725,
+      "intersection_score": 0.6175,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 17
+      "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854742+00:00"
-  },
-  {
-    "hex_id": "882830876bfffff",
-    "center": {
-      "lat": 37.802704,
-      "lon": -122.455123
-    },
-    "stress_score": 2.05,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1243,
-      "weather_score": 0.3,
-      "intersection_score": 0.55,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 23
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853946+00:00"
+    "computed_at": "2026-12-31T01:24:26.849107+00:00"
   },
   {
     "hex_id": "8828308257fffff",
@@ -1949,11 +1805,11 @@
       "lat": 37.727826,
       "lon": -122.387487
     },
-    "stress_score": 2.03,
+    "stress_score": 2.24,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0683,
+      "congestion_score": 0.1517,
       "weather_score": 0.3,
       "intersection_score": 0.6,
       "planned_event_score": 0.0
@@ -1965,7 +1821,127 @@
       "traffic_segments": 6
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852669+00:00"
+    "computed_at": "2026-12-31T01:24:26.848293+00:00"
+  },
+  {
+    "hex_id": "882830821dfffff",
+    "center": {
+      "lat": 37.736064,
+      "lon": -122.384459
+    },
+    "stress_score": 2.22,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1075,
+      "weather_score": 0.3,
+      "intersection_score": 0.6375,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848101+00:00"
+  },
+  {
+    "hex_id": "88283082d7fffff",
+    "center": {
+      "lat": 37.768723,
+      "lon": -122.439058
+    },
+    "stress_score": 2.22,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1259,
+      "weather_score": 0.3,
+      "intersection_score": 0.62,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 22
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849140+00:00"
+  },
+  {
+    "hex_id": "88283095a5fffff",
+    "center": {
+      "lat": 37.772164,
+      "lon": -122.456819
+    },
+    "stress_score": 2.21,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1671,
+      "weather_score": 0.3,
+      "intersection_score": 0.5725,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 17
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850701+00:00"
+  },
+  {
+    "hex_id": "88283082adfffff",
+    "center": {
+      "lat": 37.780697,
+      "lon": -122.387081
+    },
+    "stress_score": 2.15,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.176,
+      "weather_score": 0.3,
+      "intersection_score": 0.54,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 20
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848839+00:00"
+  },
+  {
+    "hex_id": "8828308297fffff",
+    "center": {
+      "lat": 37.791031,
+      "lon": -122.440381
+    },
+    "stress_score": 2.14,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1333,
+      "weather_score": 0.3,
+      "intersection_score": 0.5775,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 15
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848651+00:00"
   },
   {
     "hex_id": "88283095c5fffff",
@@ -1973,11 +1949,11 @@
       "lat": 37.73682,
       "lon": -122.479288
     },
-    "stress_score": 2.01,
+    "stress_score": 2.08,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1755,
+      "congestion_score": 0.2036,
       "weather_score": 0.3,
       "intersection_score": 0.485,
       "planned_event_score": 0.0
@@ -1989,7 +1965,79 @@
       "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854867+00:00"
+    "computed_at": "2026-12-31T01:24:26.850847+00:00"
+  },
+  {
+    "hex_id": "88283095e5fffff",
+    "center": {
+      "lat": 37.749854,
+      "lon": -122.455494
+    },
+    "stress_score": 2.06,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1243,
+      "weather_score": 0.3,
+      "intersection_score": 0.555,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 7
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.851039+00:00"
+  },
+  {
+    "hex_id": "882830821bfffff",
+    "center": {
+      "lat": 37.739516,
+      "lon": -122.402219
+    },
+    "stress_score": 2.05,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.155,
+      "weather_score": 0.3,
+      "intersection_score": 0.52,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 16
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848091+00:00"
+  },
+  {
+    "hex_id": "88283095abfffff",
+    "center": {
+      "lat": 37.767366,
+      "lon": -122.477599
+    },
+    "stress_score": 2.02,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.2346,
+      "weather_score": 0.3,
+      "intersection_score": 0.4275,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 28
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850732+00:00"
   },
   {
     "hex_id": "8828309551fffff",
@@ -1997,11 +2045,11 @@
       "lat": 37.702824,
       "lon": -122.463228
     },
-    "stress_score": 1.99,
+    "stress_score": 1.93,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1725,
+      "congestion_score": 0.15,
       "weather_score": 0.3,
       "intersection_score": 0.4775,
       "planned_event_score": 0.0
@@ -2013,7 +2061,7 @@
       "traffic_segments": 12
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854474+00:00"
+    "computed_at": "2026-12-31T01:24:26.850405+00:00"
   },
   {
     "hex_id": "8828308293fffff",
@@ -2037,127 +2085,7 @@
       "traffic_segments": 10
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852972+00:00"
-  },
-  {
-    "hex_id": "88283095e5fffff",
-    "center": {
-      "lat": 37.749854,
-      "lon": -122.455494
-    },
-    "stress_score": 1.9,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0629,
-      "weather_score": 0.3,
-      "intersection_score": 0.555,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 7
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.855044+00:00"
-  },
-  {
-    "hex_id": "882830950bfffff",
-    "center": {
-      "lat": 37.71346,
-      "lon": -122.449824
-    },
-    "stress_score": 1.89,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0867,
-      "weather_score": 0.3,
-      "intersection_score": 0.525,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 3
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854210+00:00"
-  },
-  {
-    "hex_id": "8828309533fffff",
-    "center": {
-      "lat": 37.744014,
-      "lon": -122.448126
-    },
-    "stress_score": 1.89,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1629,
-      "weather_score": 0.3,
-      "intersection_score": 0.45,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 14
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854379+00:00"
-  },
-  {
-    "hex_id": "88283095abfffff",
-    "center": {
-      "lat": 37.767366,
-      "lon": -122.477599
-    },
-    "stress_score": 1.85,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1704,
-      "weather_score": 0.3,
-      "intersection_score": 0.4275,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 27
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854770+00:00"
-  },
-  {
-    "hex_id": "88283095bbfffff",
-    "center": {
-      "lat": 37.776634,
-      "lon": -122.502727
-    },
-    "stress_score": 1.83,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.15,
-      "weather_score": 0.3,
-      "intersection_score": 0.44,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 5
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854830+00:00"
+    "computed_at": "2026-12-31T01:24:26.848628+00:00"
   },
   {
     "hex_id": "8828309589fffff",
@@ -2165,11 +2093,11 @@
       "lat": 37.748494,
       "lon": -122.494023
     },
-    "stress_score": 1.82,
+    "stress_score": 1.91,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.07,
+      "congestion_score": 0.106,
       "weather_score": 0.3,
       "intersection_score": 0.5125,
       "planned_event_score": 0.0
@@ -2181,7 +2109,79 @@
       "traffic_segments": 5
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854633+00:00"
+    "computed_at": "2026-12-31T01:24:26.850588+00:00"
+  },
+  {
+    "hex_id": "88283095bbfffff",
+    "center": {
+      "lat": 37.776634,
+      "lon": -122.502727
+    },
+    "stress_score": 1.91,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.178,
+      "weather_score": 0.3,
+      "intersection_score": 0.44,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 5
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850806+00:00"
+  },
+  {
+    "hex_id": "8828309533fffff",
+    "center": {
+      "lat": 37.744014,
+      "lon": -122.448126
+    },
+    "stress_score": 1.9,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1657,
+      "weather_score": 0.3,
+      "intersection_score": 0.45,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 14
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850288+00:00"
+  },
+  {
+    "hex_id": "882830876bfffff",
+    "center": {
+      "lat": 37.802704,
+      "lon": -122.455123
+    },
+    "stress_score": 1.89,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.06,
+      "weather_score": 0.3,
+      "intersection_score": 0.55,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 23
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849778+00:00"
   },
   {
     "hex_id": "882830825dfffff",
@@ -2189,11 +2189,11 @@
       "lat": 37.713741,
       "lon": -122.383149
     },
-    "stress_score": 1.81,
+    "stress_score": 1.84,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.5625,
+      "congestion_score": 0.5733,
       "weather_score": 0.3,
       "intersection_score": 0.0175,
       "planned_event_score": 0.0
@@ -2205,31 +2205,7 @@
       "traffic_segments": 12
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852695+00:00"
-  },
-  {
-    "hex_id": "8828309587fffff",
-    "center": {
-      "lat": 37.764966,
-      "lon": -122.487988
-    },
-    "stress_score": 1.8,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.2233,
-      "weather_score": 0.3,
-      "intersection_score": 0.3525,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 9
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854625+00:00"
+    "computed_at": "2026-12-31T01:24:26.848327+00:00"
   },
   {
     "hex_id": "8828309539fffff",
@@ -2237,11 +2213,11 @@
       "lat": 37.729937,
       "lon": -122.443781
     },
-    "stress_score": 1.72,
+    "stress_score": 1.84,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.044,
+      "congestion_score": 0.0933,
       "weather_score": 0.3,
       "intersection_score": 0.5,
       "planned_event_score": 0.0
@@ -2253,127 +2229,7 @@
       "traffic_segments": 15
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854405+00:00"
-  },
-  {
-    "hex_id": "88283095a9fffff",
-    "center": {
-      "lat": 37.76153,
-      "lon": -122.47023
-    },
-    "stress_score": 1.7,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0883,
-      "weather_score": 0.3,
-      "intersection_score": 0.4475,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 12
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854761+00:00"
-  },
-  {
-    "hex_id": "88283095cdfffff",
-    "center": {
-      "lat": 37.728582,
-      "lon": -122.482307
-    },
-    "stress_score": 1.7,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1,
-      "weather_score": 0.3,
-      "intersection_score": 0.435,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 6
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854898+00:00"
-  },
-  {
-    "hex_id": "88283095c7fffff",
-    "center": {
-      "lat": 37.742657,
-      "lon": -122.486656
-    },
-    "stress_score": 1.65,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.131,
-      "weather_score": 0.3,
-      "intersection_score": 0.385,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 10
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854875+00:00"
-  },
-  {
-    "hex_id": "8828309553fffff",
-    "center": {
-      "lat": 37.708665,
-      "lon": -122.470593
-    },
-    "stress_score": 1.63,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0594,
-      "weather_score": 0.3,
-      "intersection_score": 0.45,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 17
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854484+00:00"
-  },
-  {
-    "hex_id": "88283095bdfffff",
-    "center": {
-      "lat": 37.773202,
-      "lon": -122.484969
-    },
-    "stress_score": 1.62,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0938,
-      "weather_score": 0.3,
-      "intersection_score": 0.41,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 13
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854838+00:00"
+    "computed_at": "2026-12-31T01:24:26.850316+00:00"
   },
   {
     "hex_id": "882830874dfffff",
@@ -2381,11 +2237,11 @@
       "lat": 37.786236,
       "lon": -122.461167
     },
-    "stress_score": 1.6,
+    "stress_score": 1.83,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.115,
+      "congestion_score": 0.2088,
       "weather_score": 0.3,
       "intersection_score": 0.38,
       "planned_event_score": 0.0
@@ -2397,7 +2253,31 @@
       "traffic_segments": 8
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853845+00:00"
+    "computed_at": "2026-12-31T01:24:26.849658+00:00"
+  },
+  {
+    "hex_id": "88283095cdfffff",
+    "center": {
+      "lat": 37.728582,
+      "lon": -122.482307
+    },
+    "stress_score": 1.83,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1533,
+      "weather_score": 0.3,
+      "intersection_score": 0.435,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 6
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850886+00:00"
   },
   {
     "hex_id": "88283082cdfffff",
@@ -2405,11 +2285,11 @@
       "lat": 37.74536,
       "lon": -122.409586
     },
-    "stress_score": 1.59,
+    "stress_score": 1.8,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0747,
+      "congestion_score": 0.158,
       "weather_score": 0.3,
       "intersection_score": 0.4175,
       "planned_event_score": 0.0
@@ -2421,7 +2301,103 @@
       "traffic_segments": 15
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853380+00:00"
+    "computed_at": "2026-12-31T01:24:26.849096+00:00"
+  },
+  {
+    "hex_id": "88283095a9fffff",
+    "center": {
+      "lat": 37.76153,
+      "lon": -122.47023
+    },
+    "stress_score": 1.8,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1292,
+      "weather_score": 0.3,
+      "intersection_score": 0.4475,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 12
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850721+00:00"
+  },
+  {
+    "hex_id": "8828309553fffff",
+    "center": {
+      "lat": 37.708665,
+      "lon": -122.470593
+    },
+    "stress_score": 1.78,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1194,
+      "weather_score": 0.3,
+      "intersection_score": 0.45,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 17
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850416+00:00"
+  },
+  {
+    "hex_id": "88283095c7fffff",
+    "center": {
+      "lat": 37.742657,
+      "lon": -122.486656
+    },
+    "stress_score": 1.76,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.177,
+      "weather_score": 0.3,
+      "intersection_score": 0.385,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 10
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850857+00:00"
+  },
+  {
+    "hex_id": "88283095bdfffff",
+    "center": {
+      "lat": 37.773202,
+      "lon": -122.484969
+    },
+    "stress_score": 1.74,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1438,
+      "weather_score": 0.3,
+      "intersection_score": 0.41,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 13
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850817+00:00"
   },
   {
     "hex_id": "8828309565fffff",
@@ -2429,11 +2405,11 @@
       "lat": 37.708957,
       "lon": -122.403931
     },
-    "stress_score": 1.56,
+    "stress_score": 1.68,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0847,
+      "congestion_score": 0.1347,
       "weather_score": 0.3,
       "intersection_score": 0.395,
       "planned_event_score": 0.0
@@ -2445,103 +2421,7 @@
       "traffic_segments": 17
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854555+00:00"
-  },
-  {
-    "hex_id": "8828308761fffff",
-    "center": {
-      "lat": 37.805102,
-      "lon": -122.444728
-    },
-    "stress_score": 1.53,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.11,
-      "weather_score": 0.3,
-      "intersection_score": 0.3575,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 7
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853899+00:00"
-  },
-  {
-    "hex_id": "8828309425fffff",
-    "center": {
-      "lat": 37.714505,
-      "lon": -122.477958
-    },
-    "stress_score": 1.53,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.07,
-      "weather_score": 0.3,
-      "intersection_score": 0.3975,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854063+00:00"
-  },
-  {
-    "hex_id": "8828308215fffff",
-    "center": {
-      "lat": 37.744301,
-      "lon": -122.381431
-    },
-    "stress_score": 1.5,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0,
-      "weather_score": 0.3,
-      "intersection_score": 0.455,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 1
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852489+00:00"
-  },
-  {
-    "hex_id": "8828309519fffff",
-    "center": {
-      "lat": 37.716904,
-      "lon": -122.467574
-    },
-    "stress_score": 1.5,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.16,
-      "weather_score": 0.3,
-      "intersection_score": 0.295,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 6
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854285+00:00"
+    "computed_at": "2026-12-31T01:24:26.850501+00:00"
   },
   {
     "hex_id": "88283095edfffff",
@@ -2549,11 +2429,11 @@
       "lat": 37.741617,
       "lon": -122.458515
     },
-    "stress_score": 1.5,
+    "stress_score": 1.66,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.07,
+      "congestion_score": 0.1367,
       "weather_score": 0.3,
       "intersection_score": 0.385,
       "planned_event_score": 0.0
@@ -2565,69 +2445,21 @@
       "traffic_segments": 6
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.855086+00:00"
+    "computed_at": "2026-12-31T01:24:26.851087+00:00"
   },
   {
-    "hex_id": "88283095b9fffff",
+    "hex_id": "8828308761fffff",
     "center": {
-      "lat": 37.770801,
-      "lon": -122.495357
+      "lat": 37.805102,
+      "lon": -122.444728
     },
-    "stress_score": 1.44,
+    "stress_score": 1.65,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.2111,
+      "congestion_score": 0.16,
       "weather_score": 0.3,
-      "intersection_score": 0.22,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 9
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854821+00:00"
-  },
-  {
-    "hex_id": "8828308251fffff",
-    "center": {
-      "lat": 37.719588,
-      "lon": -122.390514
-    },
-    "stress_score": 1.41,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.158,
-      "weather_score": 0.3,
-      "intersection_score": 0.2625,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 10
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852635+00:00"
-  },
-  {
-    "hex_id": "8828309427fffff",
-    "center": {
-      "lat": 37.720344,
-      "lon": -122.485324
-    },
-    "stress_score": 1.4,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1043,
-      "weather_score": 0.3,
-      "intersection_score": 0.3125,
+      "intersection_score": 0.3575,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -2637,117 +2469,21 @@
       "traffic_segments": 7
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854071+00:00"
+    "computed_at": "2026-12-31T01:24:26.849721+00:00"
   },
   {
-    "hex_id": "882830958dfffff",
+    "hex_id": "8828309425fffff",
     "center": {
-      "lat": 37.750894,
-      "lon": -122.483637
+      "lat": 37.714505,
+      "lon": -122.477958
     },
-    "stress_score": 1.4,
+    "stress_score": 1.64,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1229,
+      "congestion_score": 0.1125,
       "weather_score": 0.3,
-      "intersection_score": 0.295,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 14
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854657+00:00"
-  },
-  {
-    "hex_id": "882830825bfffff",
-    "center": {
-      "lat": 37.717196,
-      "lon": -122.400905
-    },
-    "stress_score": 1.39,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0333,
-      "weather_score": 0.3,
-      "intersection_score": 0.3775,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 18
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852686+00:00"
-  },
-  {
-    "hex_id": "8828309525fffff",
-    "center": {
-      "lat": 37.731279,
-      "lon": -122.405245
-    },
-    "stress_score": 1.39,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0606,
-      "weather_score": 0.3,
-      "intersection_score": 0.35,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 16
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854328+00:00"
-  },
-  {
-    "hex_id": "88283095cbfffff",
-    "center": {
-      "lat": 37.732019,
-      "lon": -122.500057
-    },
-    "stress_score": 1.37,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.07,
-      "weather_score": 0.3,
-      "intersection_score": 0.3325,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 8
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854890+00:00"
-  },
-  {
-    "hex_id": "88283082ddfffff",
-    "center": {
-      "lat": 37.754648,
-      "lon": -122.434713
-    },
-    "stress_score": 1.31,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.22,
-      "weather_score": 0.3,
-      "intersection_score": 0.16,
+      "intersection_score": 0.3975,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -2757,31 +2493,79 @@
       "traffic_segments": 4
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853458+00:00"
+    "computed_at": "2026-12-31T01:24:26.849910+00:00"
   },
   {
-    "hex_id": "882830958bfffff",
+    "hex_id": "8828308215fffff",
     "center": {
-      "lat": 37.754329,
-      "lon": -122.501392
+      "lat": 37.744301,
+      "lon": -122.381431
     },
-    "stress_score": 1.31,
+    "stress_score": 1.52,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.218,
+      "congestion_score": 0.01,
       "weather_score": 0.3,
-      "intersection_score": 0.1625,
+      "intersection_score": 0.455,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 5
+      "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854641+00:00"
+    "computed_at": "2026-12-31T01:24:26.848055+00:00"
+  },
+  {
+    "hex_id": "8828309519fffff",
+    "center": {
+      "lat": 37.716904,
+      "lon": -122.467574
+    },
+    "stress_score": 1.52,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1683,
+      "weather_score": 0.3,
+      "intersection_score": 0.295,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 6
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850164+00:00"
+  },
+  {
+    "hex_id": "8828309587fffff",
+    "center": {
+      "lat": 37.764966,
+      "lon": -122.487988
+    },
+    "stress_score": 1.51,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1067,
+      "weather_score": 0.3,
+      "intersection_score": 0.3525,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 9
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850578+00:00"
   },
   {
     "hex_id": "8828309467fffff",
@@ -2789,11 +2573,11 @@
       "lat": 37.698027,
       "lon": -122.483993
     },
-    "stress_score": 1.3,
+    "stress_score": 1.5,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.132,
+      "congestion_score": 0.212,
       "weather_score": 0.3,
       "intersection_score": 0.2425,
       "planned_event_score": 0.0
@@ -2805,103 +2589,31 @@
       "traffic_segments": 5
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854159+00:00"
+    "computed_at": "2026-12-31T01:24:26.850017+00:00"
   },
   {
-    "hex_id": "88283095b7fffff",
+    "hex_id": "88283095cbfffff",
     "center": {
-      "lat": 37.787271,
-      "lon": -122.48932
+      "lat": 37.732019,
+      "lon": -122.500057
     },
-    "stress_score": 1.3,
+    "stress_score": 1.5,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1773,
+      "congestion_score": 0.125,
       "weather_score": 0.3,
-      "intersection_score": 0.2,
+      "intersection_score": 0.3325,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 15
+      "traffic_segments": 8
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854814+00:00"
-  },
-  {
-    "hex_id": "8828308765fffff",
-    "center": {
-      "lat": 37.807499,
-      "lon": -122.434332
-    },
-    "stress_score": 1.28,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.18,
-      "weather_score": 0.3,
-      "intersection_score": 0.1875,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 11
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853914+00:00"
-  },
-  {
-    "hex_id": "8828308213fffff",
-    "center": {
-      "lat": 37.747753,
-      "lon": -122.399193
-    },
-    "stress_score": 1.25,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0492,
-      "weather_score": 0.3,
-      "intersection_score": 0.3075,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 24
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852482+00:00"
-  },
-  {
-    "hex_id": "8828309595fffff",
-    "center": {
-      "lat": 37.768399,
-      "lon": -122.505744
-    },
-    "stress_score": 1.24,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1914,
-      "weather_score": 0.3,
-      "intersection_score": 0.16,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 7
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854682+00:00"
+    "computed_at": "2026-12-31T01:24:26.850876+00:00"
   },
   {
     "hex_id": "88283095a1fffff",
@@ -2909,11 +2621,11 @@
       "lat": 37.769765,
       "lon": -122.46721
     },
-    "stress_score": 1.24,
+    "stress_score": 1.49,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.085,
+      "congestion_score": 0.185,
       "weather_score": 0.3,
       "intersection_score": 0.2675,
       "planned_event_score": 0.0
@@ -2925,7 +2637,367 @@
       "traffic_segments": 2
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854725+00:00"
+    "computed_at": "2026-12-31T01:24:26.850679+00:00"
+  },
+  {
+    "hex_id": "882830825bfffff",
+    "center": {
+      "lat": 37.717196,
+      "lon": -122.400905
+    },
+    "stress_score": 1.43,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0506,
+      "weather_score": 0.3,
+      "intersection_score": 0.3775,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 18
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848316+00:00"
+  },
+  {
+    "hex_id": "8828309525fffff",
+    "center": {
+      "lat": 37.731279,
+      "lon": -122.405245
+    },
+    "stress_score": 1.42,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.075,
+      "weather_score": 0.3,
+      "intersection_score": 0.35,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 16
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850213+00:00"
+  },
+  {
+    "hex_id": "8828308251fffff",
+    "center": {
+      "lat": 37.719588,
+      "lon": -122.390514
+    },
+    "stress_score": 1.4,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.155,
+      "weather_score": 0.3,
+      "intersection_score": 0.2625,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 10
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848238+00:00"
+  },
+  {
+    "hex_id": "882830958dfffff",
+    "center": {
+      "lat": 37.750894,
+      "lon": -122.483637
+    },
+    "stress_score": 1.4,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1193,
+      "weather_score": 0.3,
+      "intersection_score": 0.295,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 14
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850608+00:00"
+  },
+  {
+    "hex_id": "8828309427fffff",
+    "center": {
+      "lat": 37.720344,
+      "lon": -122.485324
+    },
+    "stress_score": 1.35,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0829,
+      "weather_score": 0.3,
+      "intersection_score": 0.3125,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 7
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849920+00:00"
+  },
+  {
+    "hex_id": "882830820bfffff",
+    "center": {
+      "lat": 37.730218,
+      "lon": -122.377093
+    },
+    "stress_score": 1.33,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.25,
+      "weather_score": 0.3,
+      "intersection_score": 0.14,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 1
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848015+00:00"
+  },
+  {
+    "hex_id": "88283082a5fffff",
+    "center": {
+      "lat": 37.788932,
+      "lon": -122.384052
+    },
+    "stress_score": 1.33,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1744,
+      "weather_score": 0.3,
+      "intersection_score": 0.215,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 9
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848763+00:00"
+  },
+  {
+    "hex_id": "8828309505fffff",
+    "center": {
+      "lat": 37.718252,
+      "lon": -122.429049
+    },
+    "stress_score": 1.33,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.17,
+      "weather_score": 0.3,
+      "intersection_score": 0.2175,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 6
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850050+00:00"
+  },
+  {
+    "hex_id": "88283082ddfffff",
+    "center": {
+      "lat": 37.754648,
+      "lon": -122.434713
+    },
+    "stress_score": 1.3,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.215,
+      "weather_score": 0.3,
+      "intersection_score": 0.16,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849185+00:00"
+  },
+  {
+    "hex_id": "8828308213fffff",
+    "center": {
+      "lat": 37.747753,
+      "lon": -122.399193
+    },
+    "stress_score": 1.28,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0588,
+      "weather_score": 0.3,
+      "intersection_score": 0.3075,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 24
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.848046+00:00"
+  },
+  {
+    "hex_id": "88283095b7fffff",
+    "center": {
+      "lat": 37.787271,
+      "lon": -122.48932
+    },
+    "stress_score": 1.28,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1687,
+      "weather_score": 0.3,
+      "intersection_score": 0.2,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 15
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850785+00:00"
+  },
+  {
+    "hex_id": "8828309527fffff",
+    "center": {
+      "lat": 37.737122,
+      "lon": -122.412611
+    },
+    "stress_score": 1.24,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0739,
+      "weather_score": 0.3,
+      "intersection_score": 0.28,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 18
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850224+00:00"
+  },
+  {
+    "hex_id": "88283082d9fffff",
+    "center": {
+      "lat": 37.752251,
+      "lon": -122.445104
+    },
+    "stress_score": 1.23,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.2,
+      "weather_score": 0.3,
+      "intersection_score": 0.1475,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849149+00:00"
+  },
+  {
+    "hex_id": "8828309523fffff",
+    "center": {
+      "lat": 37.734728,
+      "lon": -122.423002
+    },
+    "stress_score": 1.23,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.101,
+      "weather_score": 0.3,
+      "intersection_score": 0.2475,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 10
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850203+00:00"
+  },
+  {
+    "hex_id": "8828309597fffff",
+    "center": {
+      "lat": 37.774232,
+      "lon": -122.513114
+    },
+    "stress_score": 1.23,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1343,
+      "weather_score": 0.3,
+      "intersection_score": 0.2125,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 7
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850642+00:00"
   },
   {
     "hex_id": "882830952dfffff",
@@ -2949,45 +3021,69 @@
       "traffic_segments": 6
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854360+00:00"
+    "computed_at": "2026-12-31T01:24:26.850253+00:00"
   },
   {
-    "hex_id": "8828309527fffff",
+    "hex_id": "882830958bfffff",
     "center": {
-      "lat": 37.737122,
-      "lon": -122.412611
+      "lat": 37.754329,
+      "lon": -122.501392
     },
-    "stress_score": 1.2,
+    "stress_score": 1.22,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0567,
+      "congestion_score": 0.182,
       "weather_score": 0.3,
-      "intersection_score": 0.28,
+      "intersection_score": 0.1625,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 18
+      "traffic_segments": 5
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854336+00:00"
+    "computed_at": "2026-12-31T01:24:26.850597+00:00"
   },
   {
-    "hex_id": "88283082a5fffff",
+    "hex_id": "8828309595fffff",
     "center": {
-      "lat": 37.788932,
-      "lon": -122.384052
+      "lat": 37.768399,
+      "lon": -122.505744
     },
-    "stress_score": 1.19,
+    "stress_score": 1.22,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1156,
+      "congestion_score": 0.1857,
       "weather_score": 0.3,
-      "intersection_score": 0.215,
+      "intersection_score": 0.16,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 7
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850633+00:00"
+  },
+  {
+    "hex_id": "88283095b9fffff",
+    "center": {
+      "lat": 37.770801,
+      "lon": -122.495357
+    },
+    "stress_score": 1.17,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1033,
+      "weather_score": 0.3,
+      "intersection_score": 0.22,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -2997,7 +3093,7 @@
       "traffic_segments": 9
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853096+00:00"
+    "computed_at": "2026-12-31T01:24:26.850796+00:00"
   },
   {
     "hex_id": "8828309435fffff",
@@ -3005,11 +3101,11 @@
       "lat": 37.723782,
       "lon": -122.503073
     },
-    "stress_score": 1.15,
+    "stress_score": 1.14,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.242,
+      "congestion_score": 0.24,
       "weather_score": 0.3,
       "intersection_score": 0.0725,
       "planned_event_score": 0.0
@@ -3021,163 +3117,43 @@
       "traffic_segments": 5
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854119+00:00"
+    "computed_at": "2026-12-31T01:24:26.849969+00:00"
   },
   {
-    "hex_id": "8828309505fffff",
+    "hex_id": "88283095d5fffff",
     "center": {
-      "lat": 37.718252,
-      "lon": -122.429049
+      "lat": 37.746092,
+      "lon": -122.504408
     },
     "stress_score": 1.13,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.09,
+      "congestion_score": 0.22,
       "weather_score": 0.3,
-      "intersection_score": 0.2175,
+      "intersection_score": 0.0875,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 6
+      "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854188+00:00"
+    "computed_at": "2026-12-31T01:24:26.850910+00:00"
   },
   {
-    "hex_id": "8828309597fffff",
+    "hex_id": "882830866dfffff",
     "center": {
-      "lat": 37.774232,
-      "lon": -122.513114
+      "lat": 37.782467,
+      "lon": -122.510097
     },
-    "stress_score": 1.11,
+    "stress_score": 1.12,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0871,
-      "weather_score": 0.3,
-      "intersection_score": 0.2125,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 7
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854690+00:00"
-  },
-  {
-    "hex_id": "8828309523fffff",
-    "center": {
-      "lat": 37.734728,
-      "lon": -122.423002
-    },
-    "stress_score": 1.09,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.046,
-      "weather_score": 0.3,
-      "intersection_score": 0.2475,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 10
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854319+00:00"
-  },
-  {
-    "hex_id": "882830950dfffff",
-    "center": {
-      "lat": 37.710013,
-      "lon": -122.432072
-    },
-    "stress_score": 1.08,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.105,
-      "weather_score": 0.3,
-      "intersection_score": 0.185,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 2
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854218+00:00"
-  },
-  {
-    "hex_id": "88283082d9fffff",
-    "center": {
-      "lat": 37.752251,
-      "lon": -122.445104
-    },
-    "stress_score": 1.07,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.135,
-      "weather_score": 0.3,
-      "intersection_score": 0.1475,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853426+00:00"
-  },
-  {
-    "hex_id": "8828309531fffff",
-    "center": {
-      "lat": 37.738174,
-      "lon": -122.440759
-    },
-    "stress_score": 1.06,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1342,
-      "weather_score": 0.3,
-      "intersection_score": 0.1475,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 12
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854369+00:00"
-  },
-  {
-    "hex_id": "8828309421fffff",
-    "center": {
-      "lat": 37.712106,
-      "lon": -122.488341
-    },
-    "stress_score": 1.05,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1475,
+      "congestion_score": 0.174,
       "weather_score": 0.3,
       "intersection_score": 0.13,
       "planned_event_score": 0.0
@@ -3186,24 +3162,24 @@
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 4
+      "traffic_segments": 5
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854047+00:00"
+    "computed_at": "2026-12-31T01:24:26.849424+00:00"
   },
   {
-    "hex_id": "882830951dfffff",
+    "hex_id": "882830955bfffff",
     "center": {
-      "lat": 37.719302,
-      "lon": -122.457189
+      "lat": 37.700426,
+      "lon": -122.473611
     },
-    "stress_score": 1.05,
+    "stress_score": 1.11,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1671,
+      "congestion_score": 0.1614,
       "weather_score": 0.3,
-      "intersection_score": 0.1075,
+      "intersection_score": 0.14,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -3213,7 +3189,31 @@
       "traffic_segments": 7
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854303+00:00"
+    "computed_at": "2026-12-31T01:24:26.850446+00:00"
+  },
+  {
+    "hex_id": "8828308765fffff",
+    "center": {
+      "lat": 37.807499,
+      "lon": -122.434332
+    },
+    "stress_score": 1.09,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1055,
+      "weather_score": 0.3,
+      "intersection_score": 0.1875,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 11
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849739+00:00"
   },
   {
     "hex_id": "88283095e7fffff",
@@ -3221,11 +3221,11 @@
       "lat": 37.755692,
       "lon": -122.462862
     },
-    "stress_score": 1.04,
+    "stress_score": 1.08,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.07,
+      "congestion_score": 0.0869,
       "weather_score": 0.3,
       "intersection_score": 0.2,
       "planned_event_score": 0.0
@@ -3237,103 +3237,7 @@
       "traffic_segments": 13
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.855052+00:00"
-  },
-  {
-    "hex_id": "882830866dfffff",
-    "center": {
-      "lat": 37.782467,
-      "lon": -122.510097
-    },
-    "stress_score": 1.02,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.134,
-      "weather_score": 0.3,
-      "intersection_score": 0.13,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 5
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853635+00:00"
-  },
-  {
-    "hex_id": "88283095d7fffff",
-    "center": {
-      "lat": 37.751927,
-      "lon": -122.511776
-    },
-    "stress_score": 1.02,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.23,
-      "weather_score": 0.3,
-      "intersection_score": 0.035,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 2
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854925+00:00"
-  },
-  {
-    "hex_id": "88283080ddfffff",
-    "center": {
-      "lat": 37.812292,
-      "lon": -122.413536
-    },
-    "stress_score": 1.01,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.142,
-      "weather_score": 0.3,
-      "intersection_score": 0.12,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 5
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852352+00:00"
-  },
-  {
-    "hex_id": "882830956dfffff",
-    "center": {
-      "lat": 37.700718,
-      "lon": -122.406955
-    },
-    "stress_score": 1.0,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1025,
-      "weather_score": 0.3,
-      "intersection_score": 0.1525,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854590+00:00"
+    "computed_at": "2026-12-31T01:24:26.851049+00:00"
   },
   {
     "hex_id": "8828309517fffff",
@@ -3341,11 +3245,11 @@
       "lat": 37.73338,
       "lon": -122.461535
     },
-    "stress_score": 0.99,
+    "stress_score": 1.07,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0848,
+      "congestion_score": 0.1162,
       "weather_score": 0.3,
       "intersection_score": 0.1675,
       "planned_event_score": 0.0
@@ -3357,7 +3261,127 @@
       "traffic_segments": 21
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854277+00:00"
+    "computed_at": "2026-12-31T01:24:26.850153+00:00"
+  },
+  {
+    "hex_id": "8828309421fffff",
+    "center": {
+      "lat": 37.712106,
+      "lon": -122.488341
+    },
+    "stress_score": 1.06,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.15,
+      "weather_score": 0.3,
+      "intersection_score": 0.13,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849892+00:00"
+  },
+  {
+    "hex_id": "882830951dfffff",
+    "center": {
+      "lat": 37.719302,
+      "lon": -122.457189
+    },
+    "stress_score": 1.04,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1629,
+      "weather_score": 0.3,
+      "intersection_score": 0.1075,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 7
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850183+00:00"
+  },
+  {
+    "hex_id": "88283082e9fffff",
+    "center": {
+      "lat": 37.75599,
+      "lon": -122.396166
+    },
+    "stress_score": 1.01,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1064,
+      "weather_score": 0.3,
+      "intersection_score": 0.1525,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 11
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849288+00:00"
+  },
+  {
+    "hex_id": "88283080d9fffff",
+    "center": {
+      "lat": 37.809896,
+      "lon": -122.423934
+    },
+    "stress_score": 1.0,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.21,
+      "weather_score": 0.3,
+      "intersection_score": 0.0475,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.847861+00:00"
+  },
+  {
+    "hex_id": "882830952bfffff",
+    "center": {
+      "lat": 37.72649,
+      "lon": -122.426026
+    },
+    "stress_score": 1.0,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1444,
+      "weather_score": 0.3,
+      "intersection_score": 0.11,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 9
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850243+00:00"
   },
   {
     "hex_id": "8828309555fffff",
@@ -3381,31 +3405,31 @@
       "traffic_segments": 4
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854492+00:00"
+    "computed_at": "2026-12-31T01:24:26.850425+00:00"
   },
   {
-    "hex_id": "882830942dfffff",
+    "hex_id": "882830956dfffff",
     "center": {
-      "lat": 37.706267,
-      "lon": -122.480976
+      "lat": 37.700718,
+      "lon": -122.406955
     },
-    "stress_score": 0.97,
+    "stress_score": 0.99,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.07,
+      "congestion_score": 0.0975,
       "weather_score": 0.3,
-      "intersection_score": 0.1725,
+      "intersection_score": 0.1525,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 1
+      "traffic_segments": 4
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854092+00:00"
+    "computed_at": "2026-12-31T01:24:26.850537+00:00"
   },
   {
     "hex_id": "8828309521fffff",
@@ -3417,7 +3441,7 @@
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0682,
+      "congestion_score": 0.0691,
       "weather_score": 0.3,
       "intersection_score": 0.175,
       "planned_event_score": 0.0
@@ -3429,31 +3453,79 @@
       "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854311+00:00"
+    "computed_at": "2026-12-31T01:24:26.850193+00:00"
   },
   {
-    "hex_id": "88283082e9fffff",
+    "hex_id": "88283080ddfffff",
     "center": {
-      "lat": 37.75599,
-      "lon": -122.396166
+      "lat": 37.812292,
+      "lon": -122.413536
     },
-    "stress_score": 0.96,
+    "stress_score": 0.95,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0891,
+      "congestion_score": 0.116,
       "weather_score": 0.3,
-      "intersection_score": 0.1525,
+      "intersection_score": 0.12,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 11
+      "traffic_segments": 5
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853525+00:00"
+    "computed_at": "2026-12-31T01:24:26.847879+00:00"
+  },
+  {
+    "hex_id": "882830874bfffff",
+    "center": {
+      "lat": 37.789671,
+      "lon": -122.47893
+    },
+    "stress_score": 0.95,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.13,
+      "weather_score": 0.3,
+      "intersection_score": 0.1075,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 2
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849648+00:00"
+  },
+  {
+    "hex_id": "8828309531fffff",
+    "center": {
+      "lat": 37.738174,
+      "lon": -122.440759
+    },
+    "stress_score": 0.95,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0892,
+      "weather_score": 0.3,
+      "intersection_score": 0.1475,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 12
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850275+00:00"
   },
   {
     "hex_id": "88283080e1fffff",
@@ -3477,7 +3549,31 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852359+00:00"
+    "computed_at": "2026-12-31T01:24:26.847887+00:00"
+  },
+  {
+    "hex_id": "8828309463fffff",
+    "center": {
+      "lat": 37.695628,
+      "lon": -122.494374
+    },
+    "stress_score": 0.94,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.23,
+      "weather_score": 0.3,
+      "intersection_score": 0.0,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 2
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850007+00:00"
   },
   {
     "hex_id": "8828309567fffff",
@@ -3489,7 +3585,7 @@
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1164,
+      "congestion_score": 0.1145,
       "weather_score": 0.3,
       "intersection_score": 0.1075,
       "planned_event_score": 0.0
@@ -3501,103 +3597,79 @@
       "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854564+00:00"
+    "computed_at": "2026-12-31T01:24:26.850511+00:00"
   },
   {
-    "hex_id": "88283080edfffff",
+    "hex_id": "8828308709fffff",
     "center": {
-      "lat": 37.816025,
-      "lon": -122.364558
-    },
-    "stress_score": 0.91,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.3443,
-      "congestion_score": 0.0,
-      "weather_score": 0.3,
-      "intersection_score": 0.055,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 1,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 1
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852402+00:00"
-  },
-  {
-    "hex_id": "8828309423fffff",
-    "center": {
-      "lat": 37.717944,
-      "lon": -122.495707
+      "lat": 37.806139,
+      "lon": -122.472888
     },
     "stress_score": 0.91,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1,
+      "congestion_score": 0.0909,
       "weather_score": 0.3,
-      "intersection_score": 0.12,
+      "intersection_score": 0.1275,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 3
+      "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854055+00:00"
+    "computed_at": "2026-12-31T01:24:26.849465+00:00"
   },
   {
-    "hex_id": "882830955bfffff",
+    "hex_id": "88283095d7fffff",
     "center": {
-      "lat": 37.700426,
-      "lon": -122.473611
+      "lat": 37.751927,
+      "lon": -122.511776
     },
-    "stress_score": 0.91,
+    "stress_score": 0.9,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0814,
+      "congestion_score": 0.18,
       "weather_score": 0.3,
-      "intersection_score": 0.14,
+      "intersection_score": 0.035,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 7
+      "traffic_segments": 2
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854509+00:00"
+    "computed_at": "2026-12-31T01:24:26.850920+00:00"
   },
   {
-    "hex_id": "8828309537fffff",
+    "hex_id": "882830950dfffff",
     "center": {
-      "lat": 37.746411,
-      "lon": -122.437736
+      "lat": 37.710013,
+      "lon": -122.432072
     },
-    "stress_score": 0.88,
+    "stress_score": 0.89,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1267,
+      "congestion_score": 0.025,
       "weather_score": 0.3,
-      "intersection_score": 0.0825,
+      "intersection_score": 0.185,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 3
+      "traffic_segments": 2
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854395+00:00"
+    "computed_at": "2026-12-31T01:24:26.850086+00:00"
   },
   {
     "hex_id": "8828308747fffff",
@@ -3605,11 +3677,11 @@
       "lat": 37.800305,
       "lon": -122.465517
     },
-    "stress_score": 0.86,
+    "stress_score": 0.88,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0367,
+      "congestion_score": 0.0411,
       "weather_score": 0.3,
       "intersection_score": 0.165,
       "planned_event_score": 0.0
@@ -3621,45 +3693,69 @@
       "traffic_segments": 9
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853819+00:00"
+    "computed_at": "2026-12-31T01:24:26.849627+00:00"
   },
   {
-    "hex_id": "882830952bfffff",
+    "hex_id": "88283082dbfffff",
     "center": {
-      "lat": 37.72649,
-      "lon": -122.426026
+      "lat": 37.75809,
+      "lon": -122.452472
     },
-    "stress_score": 0.86,
+    "stress_score": 0.85,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0911,
+      "congestion_score": 0.105,
       "weather_score": 0.3,
-      "intersection_score": 0.11,
+      "intersection_score": 0.09,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 9
+      "traffic_segments": 10
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854352+00:00"
+    "computed_at": "2026-12-31T01:24:26.849175+00:00"
   },
   {
-    "hex_id": "882830820bfffff",
+    "hex_id": "8828308743fffff",
     "center": {
-      "lat": 37.730218,
-      "lon": -122.377093
+      "lat": 37.797905,
+      "lon": -122.475909
     },
-    "stress_score": 0.81,
+    "stress_score": 0.83,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.04,
+      "congestion_score": 0.16,
       "weather_score": 0.3,
-      "intersection_score": 0.14,
+      "intersection_score": 0.0275,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 2
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849607+00:00"
+  },
+  {
+    "hex_id": "8828308201fffff",
+    "center": {
+      "lat": 37.732608,
+      "lon": -122.366698
+    },
+    "stress_score": 0.82,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.18,
+      "weather_score": 0.3,
+      "intersection_score": 0.005,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -3669,7 +3765,79 @@
       "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852456+00:00"
+    "computed_at": "2026-12-31T01:24:26.847972+00:00"
+  },
+  {
+    "hex_id": "88283095c9fffff",
+    "center": {
+      "lat": 37.726182,
+      "lon": -122.49269
+    },
+    "stress_score": 0.8,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1575,
+      "weather_score": 0.3,
+      "intersection_score": 0.02,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850867+00:00"
+  },
+  {
+    "hex_id": "8828308745fffff",
+    "center": {
+      "lat": 37.79447,
+      "lon": -122.458145
+    },
+    "stress_score": 0.79,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.1025,
+      "weather_score": 0.3,
+      "intersection_score": 0.07,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849616+00:00"
+  },
+  {
+    "hex_id": "882830942dfffff",
+    "center": {
+      "lat": 37.706267,
+      "lon": -122.480976
+    },
+    "stress_score": 0.79,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0,
+      "weather_score": 0.3,
+      "intersection_score": 0.1725,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 1
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849944+00:00"
   },
   {
     "hex_id": "8828308259fffff",
@@ -3677,11 +3845,11 @@
       "lat": 37.711349,
       "lon": -122.39354
     },
-    "stress_score": 0.81,
+    "stress_score": 0.78,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.0244,
+      "congestion_score": 0.0111,
       "weather_score": 0.3,
       "intersection_score": 0.155,
       "planned_event_score": 0.0
@@ -3693,31 +3861,55 @@
       "traffic_segments": 9
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852678+00:00"
+    "computed_at": "2026-12-31T01:24:26.848305+00:00"
   },
   {
-    "hex_id": "882830874bfffff",
+    "hex_id": "8828309423fffff",
     "center": {
-      "lat": 37.789671,
-      "lon": -122.47893
+      "lat": 37.717944,
+      "lon": -122.495707
     },
-    "stress_score": 0.78,
+    "stress_score": 0.75,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.06,
+      "congestion_score": 0.0367,
       "weather_score": 0.3,
-      "intersection_score": 0.1075,
+      "intersection_score": 0.12,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 2
+      "traffic_segments": 3
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853837+00:00"
+    "computed_at": "2026-12-31T01:24:26.849901+00:00"
+  },
+  {
+    "hex_id": "8828309537fffff",
+    "center": {
+      "lat": 37.746411,
+      "lon": -122.437736
+    },
+    "stress_score": 0.75,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0733,
+      "weather_score": 0.3,
+      "intersection_score": 0.0825,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 3
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850305+00:00"
   },
   {
     "hex_id": "8828309561fffff",
@@ -3741,79 +3933,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854522+00:00"
-  },
-  {
-    "hex_id": "88283080d9fffff",
-    "center": {
-      "lat": 37.809896,
-      "lon": -122.423934
-    },
-    "stress_score": 0.74,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.105,
-      "weather_score": 0.3,
-      "intersection_score": 0.0475,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852336+00:00"
-  },
-  {
-    "hex_id": "8828308709fffff",
-    "center": {
-      "lat": 37.806139,
-      "lon": -122.472888
-    },
-    "stress_score": 0.73,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.021,
-      "weather_score": 0.3,
-      "intersection_score": 0.1275,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 10
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853682+00:00"
-  },
-  {
-    "hex_id": "8828308745fffff",
-    "center": {
-      "lat": 37.79447,
-      "lon": -122.458145
-    },
-    "stress_score": 0.72,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.075,
-      "weather_score": 0.3,
-      "intersection_score": 0.07,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853809+00:00"
+    "computed_at": "2026-12-31T01:24:26.850462+00:00"
   },
   {
     "hex_id": "8828308017fffff",
@@ -3837,69 +3957,21 @@
       "traffic_segments": 3
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852113+00:00"
+    "computed_at": "2026-12-31T01:24:26.847587+00:00"
   },
   {
-    "hex_id": "88283082dbfffff",
+    "hex_id": "88283090b1fffff",
     "center": {
-      "lat": 37.75809,
-      "lon": -122.452472
+      "lat": 37.697263,
+      "lon": -122.389203
     },
-    "stress_score": 0.7,
+    "stress_score": 0.71,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.044,
+      "congestion_score": 0.14,
       "weather_score": 0.3,
-      "intersection_score": 0.09,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 10
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853450+00:00"
-  },
-  {
-    "hex_id": "8828308743fffff",
-    "center": {
-      "lat": 37.797905,
-      "lon": -122.475909
-    },
-    "stress_score": 0.7,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.11,
-      "weather_score": 0.3,
-      "intersection_score": 0.0275,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 2
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853801+00:00"
-  },
-  {
-    "hex_id": "88283095d5fffff",
-    "center": {
-      "lat": 37.746092,
-      "lon": -122.504408
-    },
-    "stress_score": 0.7,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.05,
-      "weather_score": 0.3,
-      "intersection_score": 0.0875,
+      "intersection_score": 0.0,
       "planned_event_score": 0.0
     },
     "counts": {
@@ -3909,55 +3981,31 @@
       "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854918+00:00"
+    "computed_at": "2026-12-31T01:24:26.849806+00:00"
   },
   {
-    "hex_id": "88283095c9fffff",
+    "hex_id": "8828308203fffff",
     "center": {
-      "lat": 37.726182,
-      "lon": -122.49269
+      "lat": 37.738455,
+      "lon": -122.374064
     },
     "stress_score": 0.68,
     "breakdown": {
       "work_zone_score": 0.0,
       "incident_score": 0.0,
-      "congestion_score": 0.1075,
+      "congestion_score": 0.0945,
       "weather_score": 0.3,
-      "intersection_score": 0.02,
+      "intersection_score": 0.0325,
       "planned_event_score": 0.0
     },
     "counts": {
       "active_incidents": 0,
       "active_work_zones": 0,
       "active_planned_events": 0,
-      "traffic_segments": 4
+      "traffic_segments": 11
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854883+00:00"
-  },
-  {
-    "hex_id": "8828309463fffff",
-    "center": {
-      "lat": 37.695628,
-      "lon": -122.494374
-    },
-    "stress_score": 0.65,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.115,
-      "weather_score": 0.3,
-      "intersection_score": 0.0,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 2
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854152+00:00"
+    "computed_at": "2026-12-31T01:24:26.847982+00:00"
   },
   {
     "hex_id": "8828309535fffff",
@@ -3981,31 +4029,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854386+00:00"
-  },
-  {
-    "hex_id": "88283090b1fffff",
-    "center": {
-      "lat": 37.697263,
-      "lon": -122.389203
-    },
-    "stress_score": 0.61,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.1,
-      "weather_score": 0.3,
-      "intersection_score": 0.0,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 1
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853969+00:00"
+    "computed_at": "2026-12-31T01:24:26.850296+00:00"
   },
   {
     "hex_id": "88283082e5fffff",
@@ -4029,31 +4053,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853505+00:00"
-  },
-  {
-    "hex_id": "8828308201fffff",
-    "center": {
-      "lat": 37.732608,
-      "lon": -122.366698
-    },
-    "stress_score": 0.57,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.08,
-      "weather_score": 0.3,
-      "intersection_score": 0.005,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 1
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852422+00:00"
+    "computed_at": "2026-12-31T01:24:26.849242+00:00"
   },
   {
     "hex_id": "88283080e3fffff",
@@ -4077,7 +4077,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852365+00:00"
+    "computed_at": "2026-12-31T01:24:26.847894+00:00"
   },
   {
     "hex_id": "88283080e7fffff",
@@ -4101,31 +4101,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852378+00:00"
-  },
-  {
-    "hex_id": "8828308203fffff",
-    "center": {
-      "lat": 37.738455,
-      "lon": -122.374064
-    },
-    "stress_score": 0.53,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0355,
-      "weather_score": 0.3,
-      "intersection_score": 0.0325,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 11
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852430+00:00"
+    "computed_at": "2026-12-31T01:24:26.847911+00:00"
   },
   {
     "hex_id": "88283080e9fffff",
@@ -4149,7 +4125,55 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852384+00:00"
+    "computed_at": "2026-12-31T01:24:26.847919+00:00"
+  },
+  {
+    "hex_id": "88283080edfffff",
+    "center": {
+      "lat": 37.816025,
+      "lon": -122.364558
+    },
+    "stress_score": 0.5,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0,
+      "weather_score": 0.3,
+      "intersection_score": 0.055,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 1
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.847947+00:00"
+  },
+  {
+    "hex_id": "88283090b3fffff",
+    "center": {
+      "lat": 37.70311,
+      "lon": -122.396566
+    },
+    "stress_score": 0.49,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.0333,
+      "weather_score": 0.3,
+      "intersection_score": 0.02,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 9
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.849816+00:00"
   },
   {
     "hex_id": "8828309429fffff",
@@ -4173,7 +4197,55 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854078+00:00"
+    "computed_at": "2026-12-31T01:24:26.849928+00:00"
+  },
+  {
+    "hex_id": "8828309529fffff",
+    "center": {
+      "lat": 37.720647,
+      "lon": -122.418661
+    },
+    "stress_score": 0.47,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.01,
+      "weather_score": 0.3,
+      "intersection_score": 0.0325,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 4
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850234+00:00"
+  },
+  {
+    "hex_id": "8828309569fffff",
+    "center": {
+      "lat": 37.698324,
+      "lon": -122.417343
+    },
+    "stress_score": 0.47,
+    "breakdown": {
+      "work_zone_score": 0.0,
+      "incident_score": 0.0,
+      "congestion_score": 0.035,
+      "weather_score": 0.3,
+      "intersection_score": 0.0075,
+      "planned_event_score": 0.0
+    },
+    "counts": {
+      "active_incidents": 0,
+      "active_work_zones": 0,
+      "active_planned_events": 0,
+      "traffic_segments": 2
+    },
+    "weather_condition": "rain",
+    "computed_at": "2026-12-31T01:24:26.850520+00:00"
   },
   {
     "hex_id": "88283095b3fffff",
@@ -4197,31 +4269,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854797+00:00"
-  },
-  {
-    "hex_id": "8828309529fffff",
-    "center": {
-      "lat": 37.720647,
-      "lon": -122.418661
-    },
-    "stress_score": 0.45,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0025,
-      "weather_score": 0.3,
-      "intersection_score": 0.0325,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 4
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854345+00:00"
+    "computed_at": "2026-12-31T01:24:26.850765+00:00"
   },
   {
     "hex_id": "882830823bfffff",
@@ -4245,31 +4293,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852580+00:00"
-  },
-  {
-    "hex_id": "88283090b3fffff",
-    "center": {
-      "lat": 37.70311,
-      "lon": -122.396566
-    },
-    "stress_score": 0.42,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0022,
-      "weather_score": 0.3,
-      "intersection_score": 0.02,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 9
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853978+00:00"
+    "computed_at": "2026-12-31T01:24:26.848168+00:00"
   },
   {
     "hex_id": "882830956bfffff",
@@ -4293,7 +4317,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854581+00:00"
+    "computed_at": "2026-12-31T01:24:26.850527+00:00"
   },
   {
     "hex_id": "8828309509fffff",
@@ -4317,7 +4341,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854203+00:00"
+    "computed_at": "2026-12-31T01:24:26.850068+00:00"
   },
   {
     "hex_id": "8828308209fffff",
@@ -4341,7 +4365,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852449+00:00"
+    "computed_at": "2026-12-31T01:24:26.848006+00:00"
   },
   {
     "hex_id": "8828308741fffff",
@@ -4365,7 +4389,7 @@
       "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853794+00:00"
+    "computed_at": "2026-12-31T01:24:26.849597+00:00"
   },
   {
     "hex_id": "88283080e5fffff",
@@ -4389,7 +4413,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852371+00:00"
+    "computed_at": "2026-12-31T01:24:26.847902+00:00"
   },
   {
     "hex_id": "8828308713fffff",
@@ -4413,31 +4437,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853707+00:00"
-  },
-  {
-    "hex_id": "8828309569fffff",
-    "center": {
-      "lat": 37.698324,
-      "lon": -122.417343
-    },
-    "stress_score": 0.38,
-    "breakdown": {
-      "work_zone_score": 0.0,
-      "incident_score": 0.0,
-      "congestion_score": 0.0,
-      "weather_score": 0.3,
-      "intersection_score": 0.0075,
-      "planned_event_score": 0.0
-    },
-    "counts": {
-      "active_incidents": 0,
-      "active_work_zones": 0,
-      "active_planned_events": 0,
-      "traffic_segments": 2
-    },
-    "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854575+00:00"
+    "computed_at": "2026-12-31T01:24:26.849497+00:00"
   },
   {
     "hex_id": "882830805bfffff",
@@ -4461,7 +4461,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852215+00:00"
+    "computed_at": "2026-12-31T01:24:26.847713+00:00"
   },
   {
     "hex_id": "8828308255fffff",
@@ -4485,7 +4485,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852659+00:00"
+    "computed_at": "2026-12-31T01:24:26.848257+00:00"
   },
   {
     "hex_id": "882830844dfffff",
@@ -4509,7 +4509,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853562+00:00"
+    "computed_at": "2026-12-31T01:24:26.849339+00:00"
   },
   {
     "hex_id": "882830870bfffff",
@@ -4533,7 +4533,7 @@
       "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853690+00:00"
+    "computed_at": "2026-12-31T01:24:26.849474+00:00"
   },
   {
     "hex_id": "8828308715fffff",
@@ -4557,7 +4557,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853714+00:00"
+    "computed_at": "2026-12-31T01:24:26.849505+00:00"
   },
   {
     "hex_id": "8828308001fffff",
@@ -4581,7 +4581,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852020+00:00"
+    "computed_at": "2026-12-31T01:24:26.847492+00:00"
   },
   {
     "hex_id": "8828308003fffff",
@@ -4605,7 +4605,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852051+00:00"
+    "computed_at": "2026-12-31T01:24:26.847519+00:00"
   },
   {
     "hex_id": "8828308009fffff",
@@ -4629,7 +4629,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852062+00:00"
+    "computed_at": "2026-12-31T01:24:26.847531+00:00"
   },
   {
     "hex_id": "882830800bfffff",
@@ -4653,7 +4653,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852070+00:00"
+    "computed_at": "2026-12-31T01:24:26.847541+00:00"
   },
   {
     "hex_id": "8828308011fffff",
@@ -4677,7 +4677,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852077+00:00"
+    "computed_at": "2026-12-31T01:24:26.847550+00:00"
   },
   {
     "hex_id": "8828308013fffff",
@@ -4701,7 +4701,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852085+00:00"
+    "computed_at": "2026-12-31T01:24:26.847557+00:00"
   },
   {
     "hex_id": "8828308015fffff",
@@ -4725,7 +4725,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852092+00:00"
+    "computed_at": "2026-12-31T01:24:26.847565+00:00"
   },
   {
     "hex_id": "8828308019fffff",
@@ -4749,7 +4749,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852119+00:00"
+    "computed_at": "2026-12-31T01:24:26.847596+00:00"
   },
   {
     "hex_id": "882830801bfffff",
@@ -4773,7 +4773,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852125+00:00"
+    "computed_at": "2026-12-31T01:24:26.847605+00:00"
   },
   {
     "hex_id": "882830801dfffff",
@@ -4797,7 +4797,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852132+00:00"
+    "computed_at": "2026-12-31T01:24:26.847613+00:00"
   },
   {
     "hex_id": "8828308031fffff",
@@ -4821,7 +4821,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852138+00:00"
+    "computed_at": "2026-12-31T01:24:26.847621+00:00"
   },
   {
     "hex_id": "8828308033fffff",
@@ -4845,7 +4845,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852146+00:00"
+    "computed_at": "2026-12-31T01:24:26.847629+00:00"
   },
   {
     "hex_id": "8828308039fffff",
@@ -4869,7 +4869,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852152+00:00"
+    "computed_at": "2026-12-31T01:24:26.847637+00:00"
   },
   {
     "hex_id": "882830803bfffff",
@@ -4893,7 +4893,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852159+00:00"
+    "computed_at": "2026-12-31T01:24:26.847645+00:00"
   },
   {
     "hex_id": "8828308043fffff",
@@ -4917,7 +4917,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852165+00:00"
+    "computed_at": "2026-12-31T01:24:26.847653+00:00"
   },
   {
     "hex_id": "8828308049fffff",
@@ -4941,7 +4941,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852171+00:00"
+    "computed_at": "2026-12-31T01:24:26.847660+00:00"
   },
   {
     "hex_id": "882830804bfffff",
@@ -4965,7 +4965,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852177+00:00"
+    "computed_at": "2026-12-31T01:24:26.847668+00:00"
   },
   {
     "hex_id": "8828308051fffff",
@@ -4989,7 +4989,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852183+00:00"
+    "computed_at": "2026-12-31T01:24:26.847675+00:00"
   },
   {
     "hex_id": "8828308053fffff",
@@ -5013,7 +5013,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852189+00:00"
+    "computed_at": "2026-12-31T01:24:26.847683+00:00"
   },
   {
     "hex_id": "8828308055fffff",
@@ -5037,7 +5037,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852195+00:00"
+    "computed_at": "2026-12-31T01:24:26.847690+00:00"
   },
   {
     "hex_id": "8828308057fffff",
@@ -5061,7 +5061,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852201+00:00"
+    "computed_at": "2026-12-31T01:24:26.847698+00:00"
   },
   {
     "hex_id": "8828308059fffff",
@@ -5085,7 +5085,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852208+00:00"
+    "computed_at": "2026-12-31T01:24:26.847706+00:00"
   },
   {
     "hex_id": "882830805dfffff",
@@ -5109,7 +5109,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852221+00:00"
+    "computed_at": "2026-12-31T01:24:26.847721+00:00"
   },
   {
     "hex_id": "8828308081fffff",
@@ -5133,7 +5133,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852228+00:00"
+    "computed_at": "2026-12-31T01:24:26.847728+00:00"
   },
   {
     "hex_id": "8828308089fffff",
@@ -5157,7 +5157,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852234+00:00"
+    "computed_at": "2026-12-31T01:24:26.847736+00:00"
   },
   {
     "hex_id": "882830808bfffff",
@@ -5181,7 +5181,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852240+00:00"
+    "computed_at": "2026-12-31T01:24:26.847743+00:00"
   },
   {
     "hex_id": "882830808dfffff",
@@ -5205,7 +5205,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852247+00:00"
+    "computed_at": "2026-12-31T01:24:26.847750+00:00"
   },
   {
     "hex_id": "8828308099fffff",
@@ -5229,7 +5229,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852253+00:00"
+    "computed_at": "2026-12-31T01:24:26.847758+00:00"
   },
   {
     "hex_id": "88283080c1fffff",
@@ -5253,7 +5253,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852258+00:00"
+    "computed_at": "2026-12-31T01:24:26.847766+00:00"
   },
   {
     "hex_id": "88283080c3fffff",
@@ -5277,7 +5277,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852264+00:00"
+    "computed_at": "2026-12-31T01:24:26.847773+00:00"
   },
   {
     "hex_id": "88283080c5fffff",
@@ -5301,7 +5301,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852271+00:00"
+    "computed_at": "2026-12-31T01:24:26.847780+00:00"
   },
   {
     "hex_id": "88283080c7fffff",
@@ -5325,7 +5325,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852277+00:00"
+    "computed_at": "2026-12-31T01:24:26.847787+00:00"
   },
   {
     "hex_id": "88283080cdfffff",
@@ -5349,7 +5349,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852305+00:00"
+    "computed_at": "2026-12-31T01:24:26.847820+00:00"
   },
   {
     "hex_id": "88283080d1fffff",
@@ -5373,7 +5373,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852311+00:00"
+    "computed_at": "2026-12-31T01:24:26.847827+00:00"
   },
   {
     "hex_id": "88283080d3fffff",
@@ -5397,7 +5397,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852317+00:00"
+    "computed_at": "2026-12-31T01:24:26.847835+00:00"
   },
   {
     "hex_id": "88283080d5fffff",
@@ -5421,7 +5421,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852323+00:00"
+    "computed_at": "2026-12-31T01:24:26.847843+00:00"
   },
   {
     "hex_id": "88283080d7fffff",
@@ -5445,7 +5445,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852328+00:00"
+    "computed_at": "2026-12-31T01:24:26.847850+00:00"
   },
   {
     "hex_id": "88283080dbfffff",
@@ -5469,7 +5469,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852342+00:00"
+    "computed_at": "2026-12-31T01:24:26.847869+00:00"
   },
   {
     "hex_id": "88283080ebfffff",
@@ -5493,7 +5493,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852390+00:00"
+    "computed_at": "2026-12-31T01:24:26.847936+00:00"
   },
   {
     "hex_id": "88283081d9fffff",
@@ -5517,7 +5517,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852408+00:00"
+    "computed_at": "2026-12-31T01:24:26.847954+00:00"
   },
   {
     "hex_id": "88283081dbfffff",
@@ -5541,7 +5541,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852414+00:00"
+    "computed_at": "2026-12-31T01:24:26.847962+00:00"
   },
   {
     "hex_id": "8828308205fffff",
@@ -5565,7 +5565,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852436+00:00"
+    "computed_at": "2026-12-31T01:24:26.847990+00:00"
   },
   {
     "hex_id": "8828308207fffff",
@@ -5589,7 +5589,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852442+00:00"
+    "computed_at": "2026-12-31T01:24:26.847997+00:00"
   },
   {
     "hex_id": "882830820dfffff",
@@ -5613,7 +5613,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852462+00:00"
+    "computed_at": "2026-12-31T01:24:26.848023+00:00"
   },
   {
     "hex_id": "8828308223fffff",
@@ -5637,7 +5637,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852532+00:00"
+    "computed_at": "2026-12-31T01:24:26.848108+00:00"
   },
   {
     "hex_id": "8828308229fffff",
@@ -5661,7 +5661,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852538+00:00"
+    "computed_at": "2026-12-31T01:24:26.848116+00:00"
   },
   {
     "hex_id": "882830822bfffff",
@@ -5685,7 +5685,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852544+00:00"
+    "computed_at": "2026-12-31T01:24:26.848123+00:00"
   },
   {
     "hex_id": "8828308231fffff",
@@ -5709,7 +5709,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852550+00:00"
+    "computed_at": "2026-12-31T01:24:26.848131+00:00"
   },
   {
     "hex_id": "8828308233fffff",
@@ -5733,7 +5733,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852556+00:00"
+    "computed_at": "2026-12-31T01:24:26.848138+00:00"
   },
   {
     "hex_id": "8828308235fffff",
@@ -5757,7 +5757,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852562+00:00"
+    "computed_at": "2026-12-31T01:24:26.848146+00:00"
   },
   {
     "hex_id": "8828308237fffff",
@@ -5781,7 +5781,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852568+00:00"
+    "computed_at": "2026-12-31T01:24:26.848153+00:00"
   },
   {
     "hex_id": "8828308239fffff",
@@ -5805,7 +5805,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852574+00:00"
+    "computed_at": "2026-12-31T01:24:26.848161+00:00"
   },
   {
     "hex_id": "882830823dfffff",
@@ -5829,7 +5829,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852586+00:00"
+    "computed_at": "2026-12-31T01:24:26.848176+00:00"
   },
   {
     "hex_id": "8828308241fffff",
@@ -5853,7 +5853,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852592+00:00"
+    "computed_at": "2026-12-31T01:24:26.848183+00:00"
   },
   {
     "hex_id": "8828308243fffff",
@@ -5877,7 +5877,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852598+00:00"
+    "computed_at": "2026-12-31T01:24:26.848191+00:00"
   },
   {
     "hex_id": "8828308245fffff",
@@ -5901,7 +5901,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852604+00:00"
+    "computed_at": "2026-12-31T01:24:26.848198+00:00"
   },
   {
     "hex_id": "8828308247fffff",
@@ -5925,7 +5925,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852610+00:00"
+    "computed_at": "2026-12-31T01:24:26.848205+00:00"
   },
   {
     "hex_id": "8828308249fffff",
@@ -5949,7 +5949,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852615+00:00"
+    "computed_at": "2026-12-31T01:24:26.848213+00:00"
   },
   {
     "hex_id": "882830824bfffff",
@@ -5973,7 +5973,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852621+00:00"
+    "computed_at": "2026-12-31T01:24:26.848220+00:00"
   },
   {
     "hex_id": "882830824dfffff",
@@ -5997,7 +5997,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852627+00:00"
+    "computed_at": "2026-12-31T01:24:26.848227+00:00"
   },
   {
     "hex_id": "8828308263fffff",
@@ -6021,7 +6021,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852701+00:00"
+    "computed_at": "2026-12-31T01:24:26.848335+00:00"
   },
   {
     "hex_id": "8828308269fffff",
@@ -6045,7 +6045,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852708+00:00"
+    "computed_at": "2026-12-31T01:24:26.848344+00:00"
   },
   {
     "hex_id": "882830826bfffff",
@@ -6069,7 +6069,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.852714+00:00"
+    "computed_at": "2026-12-31T01:24:26.848352+00:00"
   },
   {
     "hex_id": "8828308449fffff",
@@ -6093,7 +6093,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853556+00:00"
+    "computed_at": "2026-12-31T01:24:26.849331+00:00"
   },
   {
     "hex_id": "8828308621fffff",
@@ -6117,7 +6117,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853568+00:00"
+    "computed_at": "2026-12-31T01:24:26.849346+00:00"
   },
   {
     "hex_id": "8828308625fffff",
@@ -6141,7 +6141,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853574+00:00"
+    "computed_at": "2026-12-31T01:24:26.849354+00:00"
   },
   {
     "hex_id": "8828308627fffff",
@@ -6165,7 +6165,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853580+00:00"
+    "computed_at": "2026-12-31T01:24:26.849362+00:00"
   },
   {
     "hex_id": "8828308629fffff",
@@ -6189,7 +6189,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853586+00:00"
+    "computed_at": "2026-12-31T01:24:26.849369+00:00"
   },
   {
     "hex_id": "882830862dfffff",
@@ -6213,7 +6213,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853592+00:00"
+    "computed_at": "2026-12-31T01:24:26.849377+00:00"
   },
   {
     "hex_id": "8828308661fffff",
@@ -6237,7 +6237,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853600+00:00"
+    "computed_at": "2026-12-31T01:24:26.849385+00:00"
   },
   {
     "hex_id": "8828308663fffff",
@@ -6261,7 +6261,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853606+00:00"
+    "computed_at": "2026-12-31T01:24:26.849392+00:00"
   },
   {
     "hex_id": "8828308665fffff",
@@ -6285,7 +6285,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853612+00:00"
+    "computed_at": "2026-12-31T01:24:26.849399+00:00"
   },
   {
     "hex_id": "8828308667fffff",
@@ -6309,7 +6309,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853618+00:00"
+    "computed_at": "2026-12-31T01:24:26.849407+00:00"
   },
   {
     "hex_id": "8828308669fffff",
@@ -6333,7 +6333,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853624+00:00"
+    "computed_at": "2026-12-31T01:24:26.849414+00:00"
   },
   {
     "hex_id": "8828308701fffff",
@@ -6357,7 +6357,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853641+00:00"
+    "computed_at": "2026-12-31T01:24:26.849431+00:00"
   },
   {
     "hex_id": "8828308703fffff",
@@ -6381,7 +6381,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853656+00:00"
+    "computed_at": "2026-12-31T01:24:26.849439+00:00"
   },
   {
     "hex_id": "8828308705fffff",
@@ -6405,7 +6405,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853665+00:00"
+    "computed_at": "2026-12-31T01:24:26.849447+00:00"
   },
   {
     "hex_id": "8828308707fffff",
@@ -6429,7 +6429,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853671+00:00"
+    "computed_at": "2026-12-31T01:24:26.849454+00:00"
   },
   {
     "hex_id": "882830870dfffff",
@@ -6453,7 +6453,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853696+00:00"
+    "computed_at": "2026-12-31T01:24:26.849481+00:00"
   },
   {
     "hex_id": "8828308711fffff",
@@ -6477,7 +6477,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853701+00:00"
+    "computed_at": "2026-12-31T01:24:26.849489+00:00"
   },
   {
     "hex_id": "8828308717fffff",
@@ -6501,7 +6501,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853720+00:00"
+    "computed_at": "2026-12-31T01:24:26.849512+00:00"
   },
   {
     "hex_id": "8828308719fffff",
@@ -6525,7 +6525,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853726+00:00"
+    "computed_at": "2026-12-31T01:24:26.849519+00:00"
   },
   {
     "hex_id": "882830871bfffff",
@@ -6549,7 +6549,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853732+00:00"
+    "computed_at": "2026-12-31T01:24:26.849527+00:00"
   },
   {
     "hex_id": "882830871dfffff",
@@ -6573,7 +6573,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853738+00:00"
+    "computed_at": "2026-12-31T01:24:26.849534+00:00"
   },
   {
     "hex_id": "8828308721fffff",
@@ -6597,7 +6597,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853747+00:00"
+    "computed_at": "2026-12-31T01:24:26.849541+00:00"
   },
   {
     "hex_id": "8828308725fffff",
@@ -6621,7 +6621,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853755+00:00"
+    "computed_at": "2026-12-31T01:24:26.849548+00:00"
   },
   {
     "hex_id": "8828308729fffff",
@@ -6645,7 +6645,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853761+00:00"
+    "computed_at": "2026-12-31T01:24:26.849556+00:00"
   },
   {
     "hex_id": "882830872bfffff",
@@ -6669,7 +6669,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853767+00:00"
+    "computed_at": "2026-12-31T01:24:26.849563+00:00"
   },
   {
     "hex_id": "882830872dfffff",
@@ -6693,7 +6693,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853773+00:00"
+    "computed_at": "2026-12-31T01:24:26.849571+00:00"
   },
   {
     "hex_id": "8828308739fffff",
@@ -6717,7 +6717,7 @@
       "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853780+00:00"
+    "computed_at": "2026-12-31T01:24:26.849579+00:00"
   },
   {
     "hex_id": "882830873dfffff",
@@ -6741,7 +6741,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853786+00:00"
+    "computed_at": "2026-12-31T01:24:26.849588+00:00"
   },
   {
     "hex_id": "8828308751fffff",
@@ -6765,7 +6765,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853850+00:00"
+    "computed_at": "2026-12-31T01:24:26.849666+00:00"
   },
   {
     "hex_id": "8828308753fffff",
@@ -6789,7 +6789,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853856+00:00"
+    "computed_at": "2026-12-31T01:24:26.849673+00:00"
   },
   {
     "hex_id": "8828308755fffff",
@@ -6813,7 +6813,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853864+00:00"
+    "computed_at": "2026-12-31T01:24:26.849681+00:00"
   },
   {
     "hex_id": "8828308757fffff",
@@ -6837,7 +6837,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853872+00:00"
+    "computed_at": "2026-12-31T01:24:26.849688+00:00"
   },
   {
     "hex_id": "8828308759fffff",
@@ -6861,7 +6861,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853877+00:00"
+    "computed_at": "2026-12-31T01:24:26.849696+00:00"
   },
   {
     "hex_id": "882830875bfffff",
@@ -6885,7 +6885,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853885+00:00"
+    "computed_at": "2026-12-31T01:24:26.849704+00:00"
   },
   {
     "hex_id": "882830875dfffff",
@@ -6909,7 +6909,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853891+00:00"
+    "computed_at": "2026-12-31T01:24:26.849711+00:00"
   },
   {
     "hex_id": "8828308763fffff",
@@ -6933,7 +6933,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853905+00:00"
+    "computed_at": "2026-12-31T01:24:26.849728+00:00"
   },
   {
     "hex_id": "8828308767fffff",
@@ -6957,7 +6957,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853920+00:00"
+    "computed_at": "2026-12-31T01:24:26.849746+00:00"
   },
   {
     "hex_id": "88283090a7fffff",
@@ -6981,7 +6981,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853960+00:00"
+    "computed_at": "2026-12-31T01:24:26.849797+00:00"
   },
   {
     "hex_id": "88283090b5fffff",
@@ -7005,7 +7005,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853984+00:00"
+    "computed_at": "2026-12-31T01:24:26.849823+00:00"
   },
   {
     "hex_id": "88283090b7fffff",
@@ -7029,7 +7029,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853991+00:00"
+    "computed_at": "2026-12-31T01:24:26.849831+00:00"
   },
   {
     "hex_id": "8828309193fffff",
@@ -7053,7 +7053,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.853999+00:00"
+    "computed_at": "2026-12-31T01:24:26.849838+00:00"
   },
   {
     "hex_id": "882830919bfffff",
@@ -7077,7 +7077,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854005+00:00"
+    "computed_at": "2026-12-31T01:24:26.849845+00:00"
   },
   {
     "hex_id": "8828309401fffff",
@@ -7101,7 +7101,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854012+00:00"
+    "computed_at": "2026-12-31T01:24:26.849853+00:00"
   },
   {
     "hex_id": "8828309403fffff",
@@ -7125,7 +7125,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854017+00:00"
+    "computed_at": "2026-12-31T01:24:26.849860+00:00"
   },
   {
     "hex_id": "8828309405fffff",
@@ -7149,7 +7149,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854023+00:00"
+    "computed_at": "2026-12-31T01:24:26.849868+00:00"
   },
   {
     "hex_id": "8828309407fffff",
@@ -7173,7 +7173,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854031+00:00"
+    "computed_at": "2026-12-31T01:24:26.849875+00:00"
   },
   {
     "hex_id": "882830940bfffff",
@@ -7197,7 +7197,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854039+00:00"
+    "computed_at": "2026-12-31T01:24:26.849882+00:00"
   },
   {
     "hex_id": "882830942bfffff",
@@ -7221,7 +7221,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854084+00:00"
+    "computed_at": "2026-12-31T01:24:26.849935+00:00"
   },
   {
     "hex_id": "8828309431fffff",
@@ -7245,7 +7245,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854098+00:00"
+    "computed_at": "2026-12-31T01:24:26.849952+00:00"
   },
   {
     "hex_id": "8828309433fffff",
@@ -7269,7 +7269,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854106+00:00"
+    "computed_at": "2026-12-31T01:24:26.849959+00:00"
   },
   {
     "hex_id": "8828309437fffff",
@@ -7293,7 +7293,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854126+00:00"
+    "computed_at": "2026-12-31T01:24:26.849976+00:00"
   },
   {
     "hex_id": "8828309439fffff",
@@ -7317,7 +7317,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854132+00:00"
+    "computed_at": "2026-12-31T01:24:26.849983+00:00"
   },
   {
     "hex_id": "882830943bfffff",
@@ -7341,7 +7341,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854138+00:00"
+    "computed_at": "2026-12-31T01:24:26.849991+00:00"
   },
   {
     "hex_id": "882830943dfffff",
@@ -7365,7 +7365,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854144+00:00"
+    "computed_at": "2026-12-31T01:24:26.849998+00:00"
   },
   {
     "hex_id": "8828309543fffff",
@@ -7389,7 +7389,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854453+00:00"
+    "computed_at": "2026-12-31T01:24:26.850379+00:00"
   },
   {
     "hex_id": "8828309545fffff",
@@ -7413,7 +7413,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854459+00:00"
+    "computed_at": "2026-12-31T01:24:26.850387+00:00"
   },
   {
     "hex_id": "8828309547fffff",
@@ -7437,7 +7437,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854465+00:00"
+    "computed_at": "2026-12-31T01:24:26.850395+00:00"
   },
   {
     "hex_id": "882830955dfffff",
@@ -7461,7 +7461,7 @@
       "traffic_segments": 1
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854516+00:00"
+    "computed_at": "2026-12-31T01:24:26.850454+00:00"
   },
   {
     "hex_id": "8828309591fffff",
@@ -7485,7 +7485,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854667+00:00"
+    "computed_at": "2026-12-31T01:24:26.850616+00:00"
   },
   {
     "hex_id": "8828309593fffff",
@@ -7509,7 +7509,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854673+00:00"
+    "computed_at": "2026-12-31T01:24:26.850623+00:00"
   },
   {
     "hex_id": "8828309599fffff",
@@ -7533,7 +7533,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854695+00:00"
+    "computed_at": "2026-12-31T01:24:26.850649+00:00"
   },
   {
     "hex_id": "88283095d1fffff",
@@ -7557,7 +7557,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854904+00:00"
+    "computed_at": "2026-12-31T01:24:26.850894+00:00"
   },
   {
     "hex_id": "88283095d3fffff",
@@ -7581,7 +7581,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854910+00:00"
+    "computed_at": "2026-12-31T01:24:26.850901+00:00"
   },
   {
     "hex_id": "88283095d9fffff",
@@ -7605,7 +7605,7 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854932+00:00"
+    "computed_at": "2026-12-31T01:24:26.850927+00:00"
   },
   {
     "hex_id": "88283095dbfffff",
@@ -7629,6 +7629,6 @@
       "traffic_segments": 0
     },
     "weather_condition": "rain",
-    "computed_at": "2026-12-30T20:28:49.854963+00:00"
+    "computed_at": "2026-12-31T01:24:26.850944+00:00"
   }
 ]
